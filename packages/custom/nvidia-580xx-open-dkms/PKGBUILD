@@ -6,7 +6,7 @@ license=('MIT' 'GPL-2.0-only')
 depends=('dkms' 'nvidia-580xx-utils=580.196.11')
 provides=('NVIDIA-MODULE' 'nvidia')
 conflicts=('NVIDIA-MODULE' 'nvidia')
-source=("NVIDIA-kernel-module-source-$pkgver.tar.xz")
+source=("https://download.nvidia.com/XFree86/NVIDIA-kernel-module-source/NVIDIA-kernel-module-source-$pkgver.tar.xz")
 
 package() {
     cd "$srcdir/NVIDIA-kernel-module-source-$pkgver"
