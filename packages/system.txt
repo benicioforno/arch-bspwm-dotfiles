@@ -1,0 +1,9 @@
+base
+linux
+linux-headers
+linux-lts
+linux-lts-headers
+linux-firmware
+mkinitcpio
+efibootmgr
+dkms
