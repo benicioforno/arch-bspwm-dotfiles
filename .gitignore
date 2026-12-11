@@ -1,0 +1,48 @@
+# Backups
+*.bak
+*.backup
+*.old
+*~
+
+# Logs
+*.log
+
+# Cache
+.cache/
+cache/
+__pycache__/
+
+# Fish
+fish_variables
+fish_history
+
+# Neovim
+.netrwhist
+*.swp
+*.swo
+*.shada
+
+# Dados locais
+*.tmp
+*.lock
+!lazy-lock.json
+
+# Credenciais
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+tokens*
+
+# Arquivos compilados
+*.o
+*.ko
+*.pkg.tar.zst
+*.tar.xz
+
+# Dados específicos da máquina
+monitors.xml
+recently-used.xbel
+

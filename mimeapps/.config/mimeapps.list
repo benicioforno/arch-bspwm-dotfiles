@@ -1,0 +1,6 @@
+[Added Associations]
+video/quicktime=losslesscut-bin.desktop;mpv.desktop;
+video/matroska=mpv.desktop;
+
+[Default Applications]
+video/quicktime=mpv.desktop

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "break",
+
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+
+    "break",
+
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+
+    "break",
+
+    "cpu",
+    "gpu",
+    "memory",
+    "disk",
+
+    "break",
+
+    "battery",
+    "poweradapter",
+    "localip",
+
+    "break",
+
+    "colors"
+  ]
+}

@@ -1,0 +1,9 @@
+claude-code
+lib32-nvidia-580xx-utils
+localsend-bin
+losslesscut-bin
+mangojuice
+nvidia-580xx-open-dkms
+nvidia-580xx-settings
+paru
+paru-debug
