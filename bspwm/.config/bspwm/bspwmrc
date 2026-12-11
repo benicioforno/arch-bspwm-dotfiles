@@ -45,7 +45,7 @@ xrdb -merge "$HOME/.Xresources"
 xsetroot -cursor_name left_ptr
 
 # Picom
-pgrep -x picom >/dev/null || picom --config "$HOME/.config/picom/picom.conf" -b
+"$HOME/.config/picom/launch.sh"
 
 # Polybar
 "$HOME/.config/polybar/launch.sh" &
