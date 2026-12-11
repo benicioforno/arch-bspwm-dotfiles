@@ -1,15 +1,27 @@
 #! /bin/sh
 
-# Monitor
-xrandr --output HDMI-0 --mode 1920x1080 --rate 144 --primary --pos 0x0 --output DP-0 --off
+# Hardware profile
+PROFILE_DIR="$HOME/.config/bspwm/profiles"
+PROFILE="default"
+
+if [ -r "$HOME/.config/bspwm/profile" ]; then
+    read -r PROFILE <"$HOME/.config/bspwm/profile"
+fi
+
+case "$PROFILE" in
+dell-g15)
+    sh "$PROFILE_DIR/dell-g15.sh"
+    ;;
+*)
+    sh "$PROFILE_DIR/default.sh"
+    ;;
+esac
 
 # Hotkeys
 pgrep -x sxhkd >/dev/null || sxhkd &
 
 bspc config remove_disabled_monitors true
 bspc config remove_unplugged_monitors true
-
-pgrep -x sxhkd >/dev/null || sxhkd &
 
 bspc monitor -d 1 2 3 4 5
 
