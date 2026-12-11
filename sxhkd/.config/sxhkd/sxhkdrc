@@ -40,13 +40,13 @@ XF86MonBrightnessUp
 
 # Notebook brightness down
 XF86MonBrightnessDown
-    brightnessctl -c backlight set 5%-
+    brightnessctl -c backlight -n 1 set 5%-
 
-# AOC brightness up
+# External monitor brightness up
 super + XF86MonBrightnessUp
     ~/.config/polybar/scripts/brightness-aoc.sh up
 
-# AOC brightness down
+# External monitor brightness down
 super + XF86MonBrightnessDown
     ~/.config/polybar/scripts/brightness-aoc.sh down
 
@@ -174,4 +174,5 @@ super + {Left,Down,Up,Right}
 
 # Toggle compositor
 super + alt + c
-    pgrep -x picom >/dev/null && pkill -x picom || picom --config ~/.config/picom/picom.conf -b
+    if pgrep -u "$(id -u)" -x picom >/dev/null; then pkill -u "$(id -u)" -x picom; else "$HOME/.config/picom/launch.sh"; fi
+
