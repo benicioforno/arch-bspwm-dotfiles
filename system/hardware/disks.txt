@@ -1,0 +1,8 @@
+NAME          SIZE FSTYPE MOUNTPOINTS
+sda         931,5G        
+├─sda1      635,3G ext4   /run/media/benicioforno/HD Samsung 1TB
+└─sda2      296,2G ntfs   
+zram0           4G swap   [SWAP]
+nvme0n1     238,5G        
+├─nvme0n1p1     1G vfat   /boot
+└─nvme0n1p2 237,5G ext4   /

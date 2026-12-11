@@ -1,0 +1,15 @@
+bluetooth.service                  enabled disabled
+getty@.service                     enabled enabled
+lightdm.service                    enabled disabled
+NetworkManager-dispatcher.service  enabled disabled
+NetworkManager-wait-online.service enabled disabled
+NetworkManager.service             enabled disabled
+nvidia-hibernate.service           enabled disabled
+nvidia-resume.service              enabled disabled
+nvidia-suspend.service             enabled disabled
+power-profiles-daemon.service      enabled disabled
+systemd-timesyncd.service          enabled enabled
+ufw.service                        enabled disabled
+systemd-userdbd.socket             enabled enabled
+remote-fs.target                   enabled enabled
+fstrim.timer                       enabled disabled

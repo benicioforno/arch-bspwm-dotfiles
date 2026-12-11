@@ -1,0 +1,5 @@
+System Locale: LANG=pt_BR.UTF-8
+    VC Keymap: br-abnt2
+   X11 Layout: br
+    X11 Model: abnt2
+  X11 Options: terminate:ctrl_alt_bksp
