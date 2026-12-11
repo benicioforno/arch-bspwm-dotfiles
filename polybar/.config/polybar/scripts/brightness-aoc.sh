@@ -1,8 +1,24 @@
 #!/usr/bin/env bash
 
-BUS=14
+BUS="${POLYBAR_DDC_BUS:-}"
 STEP=5
-CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/brightness-aoc"
+
+# Detect DDC/CI bus when executed outside Polybar
+if [[ -z "$BUS" ]]; then
+    BUS="$(
+        LC_ALL=C ddcutil detect 2>/dev/null |
+            awk '/I2C bus:/ && !found {
+                sub(/^.*\/dev\/i2c-/, "")
+                print
+                found=1
+            }'
+    )"
+fi
+
+# Exit if no compatible monitor was detected
+[[ "$BUS" =~ ^[0-9]+$ ]] || exit 1
+
+CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/brightness-ddc-${BUS}"
 
 mkdir -p "$(dirname "$CACHE")"
 

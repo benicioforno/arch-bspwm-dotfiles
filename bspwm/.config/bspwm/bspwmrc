@@ -47,9 +47,8 @@ xsetroot -cursor_name left_ptr
 # Picom
 pgrep -x picom >/dev/null || picom --config "$HOME/.config/picom/picom.conf" -b
 
-# polybar
-pkill -x polybar
-polybar example &
+# Polybar
+"$HOME/.config/polybar/launch.sh" &
 
 # wallpaper
 feh --bg-fill ~/Pictures/Wallpapers/orangci/storm.jpg
