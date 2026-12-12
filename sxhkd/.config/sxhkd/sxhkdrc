@@ -124,11 +124,14 @@ super + {_,shift + }c
 
 # Focus next/previous desktop
 super + bracket{left,right}
-    ~/.local/bin/bspwm-slidefx -w {prev,next}
+    bash "$HOME/.config/bspwm/switch-desktop.sh" focus {prev,next}
 
 # focus the last node/desktop
-super + {grave,Tab}
-	bspc {node,desktop} -f last
+super + grave
+	bspc node -f last
+
+super + Tab
+	bash "$HOME/.config/bspwm/switch-desktop.sh" focus last
 
 # focus the older or newer node in the focus history
 super + {o,i}
@@ -138,11 +141,11 @@ super + {o,i}
 
 # Focus desktop
 super + {1-9,0}
-    ~/.local/bin/bspwm-slidefx -w {1-9,10}
+    bash "$HOME/.config/bspwm/switch-desktop.sh" focus {1-9,10}
 
 # Move the focused window to a desktop and follow it
 super + shift + {1-9,0}
-    sh "$HOME/.config/bspwm/move-window-follow.sh" {1-9,10}
+    bash "$HOME/.config/bspwm/switch-desktop.sh" move {1-9,10}
 
 #
 # preselect

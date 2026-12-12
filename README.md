@@ -42,7 +42,7 @@ Execute o instalador como usuário comum. Use as opções abaixo. As opções de
 | 2 | Para dependências AUR ausentes, prepara os pacotes oficiais, clona as receitas e pede confirmação após a revisão do PKGBUILD. Usa `makepkg` como usuário comum |
 | 3 | Faz backup de arquivos conflitantes, simula e aplica os módulos pelo GNU Stow |
 | 4 | Seleciona o perfil de hardware após aplicar os dotfiles. Enter mantém a seleção existente |
-| 5 | Instala o bspwm-slidefx em `~/.local/bin`, usado pelos atalhos de troca de desktop |
+| 5 | Instala a ferramenta bspwm-slidefx em `~/.local/bin` para uso direto no terminal |
 | 0 | Sai do instalador |
 
 Em uma máquina nova, habilite manualmente o LightDM se ele for o gerenciador de login escolhido. Se usar o NetworkManager, habilite seu serviço e configure a conexão. Selecione a sessão BSPWM no login. Para usar o Fish como shell de login, rode `chsh -s /usr/bin/fish` e entre novamente. O PipeWire e o WirePlumber fornecem o áudio da sessão.
@@ -96,10 +96,12 @@ Depois de editar a barra, rode `polybar-msg cmd restart`. Se o espaço abaixo de
 | `Super + Shift + H/J/K/L` | Troca a janela focada com a vizinha à esquerda, abaixo, acima ou à direita |
 | `Super + Shift + M` | Alterna a orientação da divisão focada. O próximo toque restaura a orientação e a ordem anteriores |
 | `Super + número` | Troca de desktop com a animação do bspwm-slidefx |
+| `Super + [ / ]` | Vai ao desktop anterior ou seguinte com a mesma animação |
+| `Super + Tab` | Volta ao último desktop visitado com animação |
 | `Super + Shift + número` | Envia a janela ao desktop escolhido, acompanha a troca animada e mantém o foco nela |
 | `Super + Esc` | Recarrega os atalhos do SXHKD |
 
-Com o Picom e o bspwm-slidefx ativos, as janelas do desktop de destino entram pela esquerda ao avançar (por exemplo, de 1 para 2) e pela direita ao voltar (de 2 para 1). Se o SlideFX estiver ausente ou falhar, o atalho de mover ainda acompanha a janela sem animação.
+Os atalhos usam um script comum para sinalizar ao Picom a direção antes de trocar de desktop. Com o Picom ativo, as janelas do destino entram pela esquerda ao avançar (por exemplo, de 1 para 2) e pela direita ao voltar (de 2 para 1). Sem o Picom, os atalhos continuam trocando de desktop e acompanhando a janela movida.
 
 ## GNU Stow e backup
 
