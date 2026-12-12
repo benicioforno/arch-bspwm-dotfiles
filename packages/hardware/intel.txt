@@ -1,2 +1,0 @@
-intel-ucode
-intel-gpu-tools // Desnescessário para o sistema funcionar

@@ -1,5 +1,5 @@
 [global]
-    font = JetBrainsMono Nerd Font 10
+    font = DepartureMono Nerd Font Mono 10
     origin = top-right
     offset = 12x42
     width = 320

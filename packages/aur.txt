@@ -1,4 +1,0 @@
-claude-code // Desnescessário para o sistema funcionar
-localsend-bin // Desnescessário para o sistema funcionar
-losslesscut-bin // Desnescessário para o sistema funcionar
-mangojuice // Desnescessário para o sistema funcionar

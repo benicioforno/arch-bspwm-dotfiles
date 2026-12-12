@@ -1,2 +1,4 @@
 Xcursor.theme: Breeze_Light
 Xcursor.size: 16
+
+URxvt.font: xft:DepartureMono Nerd Font Mono:size=10.5,xft:JetBrainsMono Nerd Font Mono:size=10.5,xft:Noto Sans:size=10.5

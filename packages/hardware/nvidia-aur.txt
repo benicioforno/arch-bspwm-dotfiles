@@ -1,3 +1,0 @@
-nvidia-580xx-utils
-lib32-nvidia-580xx-utils // Desnescessário para o sistema funcionar
-nvidia-580xx-settings // Desnescessário para o sistema funcionar

@@ -1,9 +1,0 @@
-base
-linux
-linux-headers
-linux-lts // Desnescessário para o sistema funcionar
-linux-lts-headers // Desnescessário para o sistema funcionar
-linux-firmware
-mkinitcpio
-efibootmgr // Desnescessário para o sistema funcionar
-dkms
