@@ -2,11 +2,13 @@
 
 Configurações do meu ambiente BSPWM, versionadas com Git e vinculadas ao diretório pessoal pelo GNU Stow. O repositório pressupõe um Arch Linux funcional com usuário comum, rede e vídeo configurados. O instalador aplica os dotfiles e instala as dependências da sessão gráfica.
 
-As capturas abaixo registram uma versão anterior da aparência do ambiente.
+## Capturas de tela
 
-![Área de trabalho com BSPWM e Polybar](assets/prints-of-the-system/desktop.png)
+![Área de trabalho com BSPWM e Polybar usando Departure Mono](assets/prints-of-the-system/departure-desktop.png)
 
-![Terminal Kitty com o monitor de sistema btop](assets/prints-of-the-system/terminal-btop.png)
+![Launcher Rofi com Departure Mono](assets/prints-of-the-system/departure-rofi.png)
+
+![Terminal Kitty com Fastfetch e o monitor de sistema btop](assets/prints-of-the-system/departure-terminal-btop.png)
 
 ## Estrutura
 
