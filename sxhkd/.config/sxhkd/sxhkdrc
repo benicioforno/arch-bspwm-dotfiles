@@ -142,7 +142,7 @@ super + {1-9,0}
 
 # Move the focused window to a desktop and follow it
 super + shift + {1-9,0}
-    bspc node -d {1-9,10} --follow
+    sh "$HOME/.config/bspwm/move-window-follow.sh" {1-9,10}
 
 #
 # preselect

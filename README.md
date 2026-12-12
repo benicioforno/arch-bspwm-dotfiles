@@ -95,8 +95,11 @@ Depois de editar a barra, rode `polybar-msg cmd restart`. Se o espaço abaixo de
 |---|---|
 | `Super + Shift + H/J/K/L` | Troca a janela focada com a vizinha à esquerda, abaixo, acima ou à direita |
 | `Super + Shift + M` | Alterna a orientação da divisão focada. O próximo toque restaura a orientação e a ordem anteriores |
-| `Super + Shift + número` | Envia a janela ao desktop escolhido e mantém o foco nela |
+| `Super + número` | Troca de desktop com a animação do bspwm-slidefx |
+| `Super + Shift + número` | Envia a janela ao desktop escolhido, acompanha a troca animada e mantém o foco nela |
 | `Super + Esc` | Recarrega os atalhos do SXHKD |
+
+Com o Picom e o bspwm-slidefx ativos, as janelas do desktop de destino entram pela esquerda ao avançar (por exemplo, de 1 para 2) e pela direita ao voltar (de 2 para 1). Se o SlideFX estiver ausente ou falhar, o atalho de mover ainda acompanha a janela sem animação.
 
 ## GNU Stow e backup
 
