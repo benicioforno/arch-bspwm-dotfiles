@@ -1,5 +1,7 @@
 configuration {
   font: "JetBrainsMono Nerd Font 11";
+  drun-display-format: "{name}";
+  show-icons: true;
 }
 
 @theme "catppuccin-default"

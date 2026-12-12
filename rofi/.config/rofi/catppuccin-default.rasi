@@ -8,13 +8,13 @@
   lightfg:                     @text;
   separatorcolor:              @foreground;
   urgent-foreground:           @red;
-  alternate-urgent-background: @lightbg;
+  alternate-urgent-background: @background;
   lightbg:                     @mantle;
   background-color:            transparent;
   border-color:                @foreground;
   normal-background:           @background;
   selected-urgent-background:  @red;
-  alternate-active-background: @lightbg;
+  alternate-active-background: @background;
   spacing:                     2;
   alternate-normal-foreground: @foreground;
   urgent-background:           @background;
@@ -24,7 +24,7 @@
   selected-active-background:  @blue;
   active-background:           @background;
   selected-normal-background:  @lightfg;
-  alternate-normal-background: @lightbg;
+  alternate-normal-background: @background;
   foreground:                  @text;
   selected-urgent-foreground:  @background;
   normal-foreground:           @foreground;
@@ -33,7 +33,7 @@
 
 }
 element {
-    padding: 1px ;
+    padding: 5px ;
     cursor:  pointer;
     spacing: 5px ;
     border:  0;
@@ -87,6 +87,7 @@ element-icon {
     text-color:       inherit;
 }
 window {
+    width: 35%;
     padding:          5;
     background-color: @background;
     border:           1;
@@ -109,7 +110,8 @@ listview {
     border-color: @separatorcolor;
     spacing:      2px ;
     fixed-height: 0;
-    border:       2px dash 0px 0px ;
+    border:       2px 0px 0px ;
+    lines: 8;
 }
 scrollbar {
     width:        4px ;
@@ -148,7 +150,8 @@ inputbar {
     padding:    1px ;
     spacing:    0px ;
     text-color: @normal-foreground;
-    children:   [ "prompt","textbox-prompt-colon","entry","num-filtered-rows","textbox-num-sep","num-rows","case-indicator" ];
+    children: [ "entry", "num-filtered-rows", "textbox-num-sep", "num-rows", "case-indicator" ];
+
 }
 case-indicator {
     spacing:    0;
@@ -159,7 +162,7 @@ entry {
     cursor:            text;
     spacing:           0;
     placeholder-color: Gray;
-    placeholder:       "Type to filter";
+    placeholder:       "Pesquisar";
 }
 prompt {
     spacing:    0;
