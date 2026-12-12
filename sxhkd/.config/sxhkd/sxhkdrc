@@ -78,6 +78,10 @@ super + {_,shift + }w
 super + m
 	bspc desktop -l next
 
+# toggle the split around the focused window
+super + shift + m
+	sh "$HOME/.config/bspwm/toggle-split.sh"
+
 # send the newest marked node to the newest preselected node
 super + y
 	bspc node newest.marked.local -n newest.!automatic.local
@@ -103,8 +107,12 @@ super + ctrl + {m,x,y,z}
 #
 
 # focus the node in the given direction
-super + {_,shift + }{h,j,k,l}
-	bspc node -{f,s} {west,south,north,east}
+super + {h,j,k,l}
+	bspc node -f {west,south,north,east}
+
+# swap the focused window with the window in the given direction
+super + shift + {h,j,k,l}
+	bspc node -s {west,south,north,east}
 
 # focus the node for the given path jump
 super + alt + {p,b,comma,period}
@@ -132,9 +140,9 @@ super + {o,i}
 super + {1-9,0}
     ~/.local/bin/bspwm-slidefx -w {1-9,10}
 
-# Move window to desktop
+# Move the focused window to a desktop and follow it
 super + shift + {1-9,0}
-    bspc node -d {1-9,10}
+    bspc node -d {1-9,10} --follow
 
 #
 # preselect

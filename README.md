@@ -4,11 +4,11 @@ Configurações do meu ambiente BSPWM, versionadas com Git e vinculadas ao diret
 
 ## Capturas de tela
 
-![Área de trabalho com BSPWM e Polybar usando Departure Mono](assets/prints-of-the-system/departure-desktop.png)
+![Área de trabalho com BSPWM, Polybar e o tema monocromático](assets/prints-of-the-system/departure-dark-desktop.png)
 
-![Launcher Rofi com Departure Mono](assets/prints-of-the-system/departure-rofi.png)
+![Launcher Rofi em tons de cinza com Departure Mono](assets/prints-of-the-system/departure-dark-rofi.png)
 
-![Terminal Kitty com Fastfetch e o monitor de sistema btop](assets/prints-of-the-system/departure-terminal-btop.png)
+![Terminal Kitty com Fastfetch e btop no tema monocromático](assets/prints-of-the-system/departure-dark-fastfetch-btop.png)
 
 ## Estrutura
 
@@ -79,11 +79,24 @@ fc-match emoji
 
 Para aplicar alterações em uma sessão X11 existente, mescle o Xresources com `xrdb -merge ~/.Xresources`, recarregue o Kitty com `Ctrl+Shift+F5` e o Dunst com `dunstctl reload`. O script `~/.config/polybar/launch.sh` reinicia só a barra. Reabra aplicativos GTK e Qt se eles mantiverem a fonte antiga em memória.
 
+## Tema monocromático
+
+BSPWM, Polybar, Rofi, Dunst e Kitty usam fundos escuros, texto claro e destaques em tons de cinza. O GTK usa Adwaita escuro com realces neutros, o LazyVim usa o tema `quiet` com o Explorer e a Lualine ajustados, e o btop usa `greyscale`. Os ícones Papirus, o cursor Breeze Light e a fonte Departure Mono continuam em uso.
+
 ## Polybar e espaçamento
 
-A barra tem 25 px de altura e usa Departure Mono a 10 pt, com deslocamento vertical de 2 px. Em `polybar/.config/polybar/config.ini`, `module-margin = 3px` controla a margem de cada lado dos módulos, inclusive entre o ícone do Arch e os desktops. Os quatro valores `label-*-padding = 1` controlam o espaço em torno dos números dos desktops. O BSPWM usa 4 px de espaço entre janelas e carrega o wallpaper `cat-vibin.png`.
+A barra tem 25 px de altura e usa Departure Mono a 10 pt, com deslocamento vertical de 2 px. Em `polybar/.config/polybar/config.ini`, `module-margin = 3px` controla a margem de cada lado dos módulos, inclusive entre o ícone do Arch e os desktops. Os quatro valores `label-*-padding = 1` controlam o espaço em torno dos números dos desktops. O BSPWM usa 4 px de espaço entre janelas e carrega o wallpaper `dark-pixel-earth.png`.
 
 Depois de editar a barra, rode `polybar-msg cmd restart`. Se o espaço abaixo dela parecer maior após mudar a altura, confira o valor reservado no monitor ativo com `bspc config -m focused top_padding`. Se o valor ainda refletir a altura anterior, ajuste-o para a altura atual com `bspc config -m focused top_padding 25`.
+
+## Atalhos de janelas
+
+| Atalho | Ação |
+|---|---|
+| `Super + Shift + H/J/K/L` | Troca a janela focada com a vizinha à esquerda, abaixo, acima ou à direita |
+| `Super + Shift + M` | Alterna a orientação da divisão focada. O próximo toque restaura a orientação e a ordem anteriores |
+| `Super + Shift + número` | Envia a janela ao desktop escolhido e mantém o foco nela |
+| `Super + Esc` | Recarrega os atalhos do SXHKD |
 
 ## GNU Stow e backup
 

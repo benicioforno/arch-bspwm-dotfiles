@@ -6,23 +6,23 @@
     padding = 12
     horizontal_padding = 12
     frame_width = 2
-    frame_color = "#cba6f7"
+    frame_color = "#777777"
     separator_color = frame
     corner_radius = 0
     transparency = 0
 
 [urgency_low]
-    background = "#1e1e2e"
-    foreground = "#cdd6f4"
+    background = "#141414"
+    foreground = "#e3e3e3"
     timeout = 3
 
 [urgency_normal]
-    background = "#1e1e2e"
-    foreground = "#cdd6f4"
+    background = "#141414"
+    foreground = "#e3e3e3"
     timeout = 5
 
 [urgency_critical]
-    background = "#1e1e2e"
-    foreground = "#f38ba8"
-    frame_color = "#f38ba8"
+    background = "#2b2b2b"
+    foreground = "#ffffff"
+    frame_color = "#ffffff"
     timeout = 0
