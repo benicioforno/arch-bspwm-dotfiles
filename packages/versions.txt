@@ -1,57 +1,57 @@
-7zip 26.06-1
+7zip 26.06-1 // Desnescessário para o sistema funcionar
 abseil-cpp 20260817.0-2
 acl 2.4.0-1
-ada 4.1.1-1
+ada 4.1.1-1 // Desnescessário para o sistema funcionar
 adwaita-cursors 51.0-1
 adwaita-fonts 51.0-2
 adwaita-icon-theme 51.0-1
 adwaita-icon-theme-legacy 46.2-3
 alsa-card-profiles 1:1.6.12-1
 alsa-lib 1.2.16.1-1
-alsa-plugins 1:1.2.12-6
+alsa-plugins 1:1.2.12-6 // Desnescessário para o sistema funcionar
 alsa-topology-conf 1.2.5.1-4
 alsa-ucm-conf 1.2.16.1-1
-aom 3.15.3-1
-apparmor 4.1.8-2
+aom 3.15.3-1 // Desnescessário para o sistema funcionar
+apparmor 4.1.8-2 // Desnescessário para o sistema funcionar
 archlinux-keyring 20261204-1
 at-spi2-core 2.62.2-1
-attica 6.32.0-1
+attica 6.32.0-1 // Desnescessário para o sistema funcionar
 attr 2.6.0-1
 audit 4.2.2-1
 autoconf 2.73-1
 automake 1.20-1
 avahi 1:0.9rc5-2
-ayatana-ido 0.10.4-1
+ayatana-ido 0.10.4-1 // Desnescessário para o sistema funcionar
 base 3-3
 base-devel 1-2
 bash 5.3.20-1
 binutils 2.47-4
 bison 3.8.2-8
-blas 3.12.1-2
-bluez 5.88-1
+blas 3.12.1-2 // Desnescessário para o sistema funcionar
+bluez 5.88-1 // Desnescessário para o sistema funcionar
 bluez-libs 5.88-1
-bluez-utils 5.88-1
+bluez-utils 5.88-1 // Desnescessário para o sistema funcionar
 boost-libs 1.92.0-2
-breeze-cursors 6.8.4-1
-breeze-icons 6.32.0-1
-brightnessctl 0.5.1-3
+breeze-cursors 6.8.4-1 // Desnescessário para o sistema funcionar
+breeze-icons 6.32.0-1 // Desnescessário para o sistema funcionar
+brightnessctl 0.5.1-3 // Desnescessário para o sistema funcionar
 brotli 1.2.1-1
 bspwm 0.9.12-1
-btop 1.4.8-1
+btop 1.4.8-1 // Desnescessário para o sistema funcionar
 bubblewrap 0.13.1-1
 bzip2 1.0.8-6
-c-ares 1.34.9-1
+c-ares 1.34.9-1 // Desnescessário para o sistema funcionar
 ca-certificates 20240618-1
 ca-certificates-mozilla 3.135-1
 ca-certificates-utils 20240618-1
 cairo 1.18.6-1
-cblas 3.12.1-2
-cdparanoia 10.2-10
-cjson 1.7.19-1
-claude-code 2.1.345-1
-cmark 0.31.2-1
-compiler-rt 23.1.5-1
-convertlit 1.8-13
+cblas 3.12.1-2 // Desnescessário para o sistema funcionar
+cdparanoia 10.2-10 // Desnescessário para o sistema funcionar
+cjson 1.7.19-1 // Desnescessário para o sistema funcionar
+claude-code 2.1.345-1 // Desnescessário para o sistema funcionar
+cmark 0.31.2-1 // Desnescessário para o sistema funcionar
+compiler-rt 23.1.5-1 // Desnescessário para o sistema funcionar
+convertlit 1.8-13 // Desnescessário para o sistema funcionar
 coreutils 9.12-3
 cpio 2.15-3
 cryptsetup 2.8.9-1
@@ -63,292 +63,292 @@ dbus-broker 37-3
 dbus-broker-units 37-3
 dbus-units 37-3
 dconf 51.0-1
-ddcutil 3.0.2-1
+ddcutil 3.0.2-1 // Desnescessário para o sistema funcionar
 debugedit 5.4-1
 default-cursors 3-1
 desktop-file-utils 0.29-1
 device-mapper 2.03.44-1
 diffutils 3.12-2
 dkms 3.4.5-1
-dmenu 5.4-1
-dmidecode 3.7-1
-docbook-xml 4.5-11
-docbook-xsl 1.79.2-9
-double-conversion 3.4.0-1
+dmenu 5.4-1 // Desnescessário para o sistema funcionar
+dmidecode 3.7-1 // Desnescessário para o sistema funcionar
+docbook-xml 4.5-11 // Desnescessário para o sistema funcionar
+docbook-xsl 1.79.2-9 // Desnescessário para o sistema funcionar
+double-conversion 3.4.0-1 // Desnescessário para o sistema funcionar
 duktape 2.7.0-7
 dunst 1.13.2-3
 e2fsprogs 1.47.4-1
-ebook-tools 0.2.2-9
-efibootmgr 18-4
-efivar 39-2
+ebook-tools 0.2.2-9 // Desnescessário para o sistema funcionar
+efibootmgr 18-4 // Desnescessário para o sistema funcionar
+efivar 39-2 // Desnescessário para o sistema funcionar
 egl-gbm 1.1.4-1
 egl-wayland 4:1.1.24-1
 egl-wayland2 1.0.2-1
 egl-x11 1.0.6-1
 eglexternalplatform 1.2.1-1
 elfutils 0.197-1
-exiv2 0.28.9-1
+exiv2 0.28.9-1 // Desnescessário para o sistema funcionar
 exo 4.20.0-2
 expat 2.11.0-1
 fakeroot 2:1.37.2-1
-fastfetch 2.72.0-1
+fastfetch 2.72.0-1 // Desnescessário para o sistema funcionar
 feh 3.13.1-1
-ffmpeg 2:9.1-2
+ffmpeg 2:9.1-2 // Desnescessário para o sistema funcionar
 fftw 3.3.11-1
 file 5.48-1
 filesystem 2025.10.12-1
 findutils 4.11.0-1
-firefox 161.0.1-1
+firefox 161.0.1-1 // Desnescessário para o sistema funcionar
 fish 4.9.3-1
 flac 1.5.0-1
-flameshot 15.0.0-1
+flameshot 15.0.0-1 // Desnescessário para o sistema funcionar
 flex 2.7.15-1
-fmt 12.2.0-1
+fmt 12.2.0-1 // Desnescessário para o sistema funcionar
 fontconfig 2:2.18.4-1
-freeglut 3.8.0-1
+freeglut 3.8.0-1 // Desnescessário para o sistema funcionar
 freetype2 2.15.0-1
-frei0r-plugins 3.7.1-2
+frei0r-plugins 3.7.1-2 // Desnescessário para o sistema funcionar
 fribidi 1.0.18-1
 fuse-common 3.18.3-1
-fuse2 2.9.9-6
+fuse2 2.9.9-6 // Desnescessário para o sistema funcionar
 fuse3 3.18.3-1
-gamemode 1.8.2-3
-gavl 2.0.1-2
+gamemode 1.8.2-3 // Desnescessário para o sistema funcionar
+gavl 2.0.1-2 // Desnescessário para o sistema funcionar
 gawk 5.4.1-1
 gc 8.2.12-1
 gcc 16.2.1+r23+gd564253eb6c8-1
 gcc-libs 16.2.1+r23+gd564253eb6c8-1
 gcr-4 4.4.1-1
-gd 2.3.3-9
+gd 2.3.3-9 // Desnescessário para o sistema funcionar
 gdb 18.1-2
 gdb-common 18.1-2
 gdbm 1.26-2
 gdk-pixbuf2 2.44.8-1
 gettext 1.0-2
-ghostscript 10.08.0-1
+ghostscript 10.08.0-1 // Desnescessário para o sistema funcionar
 giflib 6.1.3-2
 git 2.56.1-1
-github-cli 2.106.1-1
-glew 2.3.1-1
-glfw 1:3.5.1-1
+github-cli 2.106.1-1 // Desnescessário para o sistema funcionar
+glew 2.3.1-1 // Desnescessário para o sistema funcionar
+glfw 1:3.5.1-1 // Desnescessário para o sistema funcionar
 glib-networking 1:2.90.1-1
 glib2 2.90.2-1
-glib2-docs 2.90.2-1
+glib2-docs 2.90.2-1 // Desnescessário para o sistema funcionar
 glibc 2.44+r78+gfcfb867c58ab-1
-glslang 1:1.4.363.0-1
-glu 9.0.3-3
+glslang 1:1.4.363.0-1 // Desnescessário para o sistema funcionar
+glu 9.0.3-3 // Desnescessário para o sistema funcionar
 glycin 2.2.6-2
 gmp 6.3.0-3
-gnu-free-fonts 20120503-9
+gnu-free-fonts 20120503-9 // Desnescessário para o sistema funcionar
 gnulib-l10n 20241231-1
 gnupg 2.4.9-4
 gnutls 3.8.14-1
 gperftools 2.19.3-1
 gpgme 2.3.1-1
-gpgmepp 2.2.0-1
+gpgmepp 2.2.0-1 // Desnescessário para o sistema funcionar
 gpm 1.20.7.r38.ge82d1a6-7
-graphene 1.10.8-2
+graphene 1.10.8-2 // Desnescessário para o sistema funcionar
 graphite 1:1.3.15-1
-graphviz 16.1.3-1
+graphviz 16.1.3-1 // Desnescessário para o sistema funcionar
 grep 3.12-2
 groff 1.24.2-1
 gsettings-desktop-schemas 51.0-1
 gsettings-system-schemas 51.0-1
-gsfonts 20200910-6
-gsm 1.0.24-1
-gssdp 1.6.6-1
-gst-plugin-pipewire 1:1.6.12-1
-gst-plugins-bad-libs 1.28.9-3
-gst-plugins-base 1.28.9-3
-gst-plugins-base-libs 1.28.9-3
-gstreamer 1.28.9-3
+gsfonts 20200910-6 // Desnescessário para o sistema funcionar
+gsm 1.0.24-1 // Desnescessário para o sistema funcionar
+gssdp 1.6.6-1 // Desnescessário para o sistema funcionar
+gst-plugin-pipewire 1:1.6.12-1 // Desnescessário para o sistema funcionar
+gst-plugins-bad-libs 1.28.9-3 // Desnescessário para o sistema funcionar
+gst-plugins-base 1.28.9-3 // Desnescessário para o sistema funcionar
+gst-plugins-base-libs 1.28.9-3 // Desnescessário para o sistema funcionar
+gstreamer 1.28.9-3 // Desnescessário para o sistema funcionar
 gtest 1.18.0-1
-gtk-doc 1.37.1-1
+gtk-doc 1.37.1-1 // Desnescessário para o sistema funcionar
 gtk-update-icon-cache 1:4.24.2-1
 gtk3 1:3.24.52-2
-gtk4 1:4.24.2-1
-gts 0.7.6.121130-5
+gtk4 1:4.24.2-1 // Desnescessário para o sistema funcionar
+gts 0.7.6.121130-5 // Desnescessário para o sistema funcionar
 guile 3.0.12-1
-gupnp 1:1.6.10-1
-gupnp-igd 1.6.0-2
+gupnp 1:1.6.10-1 // Desnescessário para o sistema funcionar
+gupnp-igd 1.6.0-2 // Desnescessário para o sistema funcionar
 gvfs 1.62.0-3
-gvfs-afc 1.62.0-3
-gvfs-gphoto2 1.62.0-3
-gvfs-mtp 1.62.0-3
+gvfs-afc 1.62.0-3 // Desnescessário para o sistema funcionar
+gvfs-gphoto2 1.62.0-3 // Desnescessário para o sistema funcionar
+gvfs-mtp 1.62.0-3 // Desnescessário para o sistema funcionar
 gzip 1.15-1
 harfbuzz 15.2.0-1
 hicolor-icon-theme 0.18-1
-hidapi 0.15.0-1
+hidapi 0.15.0-1 // Desnescessário para o sistema funcionar
 highway 1.4.0-1
-htop 3.5.3-1
+htop 3.5.3-1 // Desnescessário para o sistema funcionar
 hwdata 0.412-1
-hwloc 2.16.0-1
-i2c-tools 4.4-4
+hwloc 2.16.0-1 // Desnescessário para o sistema funcionar
+i2c-tools 4.4-4 // Desnescessário para o sistema funcionar
 iana-etc 20260617-1
 icu 78.3-1
-ijs 0.35-7
-imath 3.2.3-1
+ijs 0.35-7 // Desnescessário para o sistema funcionar
+imath 3.2.3-1 // Desnescessário para o sistema funcionar
 imlib2 1.13.0-2
-intel-gpu-tools 2.6-1
+intel-gpu-tools 2.6-1 // Desnescessário para o sistema funcionar
 intel-ucode 20261110-1
 iproute2 7.3.0-1
 iptables 1:1.8.13-1
 iputils 20250605-1
 iso-codes 4.20.1-1
 jansson 2.15.1-1
-jasper 4.2.9-1
-jbig2dec 0.20-2
+jasper 4.2.9-1 // Desnescessário para o sistema funcionar
+jbig2dec 0.20-2 // Desnescessário para o sistema funcionar
 jbigkit 2.2-1
 json-c 0.19-1
 json-glib 1.10.8-1
 jsoncpp 1.9.8-1
-judy 1.0.5-10
-kaccounts-integration 26.08.3-1
-karchive 6.32.0-1
+judy 1.0.5-10 // Desnescessário para o sistema funcionar
+kaccounts-integration 26.08.3-1 // Desnescessário para o sistema funcionar
+karchive 6.32.0-1 // Desnescessário para o sistema funcionar
 kbd 2.10.0-1
-kbookmarks 6.32.0-1
-kcmutils 6.32.0-1
-kcodecs 6.32.0-1
-kcolorscheme 6.32.0-1
-kcompletion 6.32.0-1
-kconfig 6.32.0-1
-kconfigwidgets 6.32.0-1
-kcoreaddons 6.32.0-1
-kcrash 6.32.0-1
-kdbusaddons 6.32.0-1
-kddockwidgets 2.5.1-1
-kdenlive 26.08.3-1
+kbookmarks 6.32.0-1 // Desnescessário para o sistema funcionar
+kcmutils 6.32.0-1 // Desnescessário para o sistema funcionar
+kcodecs 6.32.0-1 // Desnescessário para o sistema funcionar
+kcolorscheme 6.32.0-1 // Desnescessário para o sistema funcionar
+kcompletion 6.32.0-1 // Desnescessário para o sistema funcionar
+kconfig 6.32.0-1 // Desnescessário para o sistema funcionar
+kconfigwidgets 6.32.0-1 // Desnescessário para o sistema funcionar
+kcoreaddons 6.32.0-1 // Desnescessário para o sistema funcionar
+kcrash 6.32.0-1 // Desnescessário para o sistema funcionar
+kdbusaddons 6.32.0-1 // Desnescessário para o sistema funcionar
+kddockwidgets 2.5.1-1 // Desnescessário para o sistema funcionar
+kdenlive 26.08.3-1 // Desnescessário para o sistema funcionar
 keyutils 1.6.3-4
-kfilemetadata 6.32.0-1
-kglobalaccel 6.32.0-1
-kguiaddons 6.32.0-1
-ki18n 6.32.0-1
-kiconthemes 6.32.0-1
-kio 6.32.0-1
-kirigami 6.32.0-1
-kitemmodels 6.32.0-1
-kitemviews 6.32.0-1
+kfilemetadata 6.32.0-1 // Desnescessário para o sistema funcionar
+kglobalaccel 6.32.0-1 // Desnescessário para o sistema funcionar
+kguiaddons 6.32.0-1 // Desnescessário para o sistema funcionar
+ki18n 6.32.0-1 // Desnescessário para o sistema funcionar
+kiconthemes 6.32.0-1 // Desnescessário para o sistema funcionar
+kio 6.32.0-1 // Desnescessário para o sistema funcionar
+kirigami 6.32.0-1 // Desnescessário para o sistema funcionar
+kitemmodels 6.32.0-1 // Desnescessário para o sistema funcionar
+kitemviews 6.32.0-1 // Desnescessário para o sistema funcionar
 kitty 0.51.1-1
 kitty-shell-integration 0.51.1-1
 kitty-terminfo 0.51.1-1
-kjobwidgets 6.32.0-1
+kjobwidgets 6.32.0-1 // Desnescessário para o sistema funcionar
 kmod 34.4-1
-knewstuff 6.32.0-1
-knotifications 6.32.0-1
-knotifyconfig 6.32.0-1
-kpackage 6.32.0-1
+knewstuff 6.32.0-1 // Desnescessário para o sistema funcionar
+knotifications 6.32.0-1 // Desnescessário para o sistema funcionar
+knotifyconfig 6.32.0-1 // Desnescessário para o sistema funcionar
+kpackage 6.32.0-1 // Desnescessário para o sistema funcionar
 krb5 1.22.2-2
-kservice 6.32.0-1
-ktextwidgets 6.32.0-1
-kwallet 6.32.0-1
-kwidgetsaddons 6.32.0-1
-kwindowsystem 6.32.0-1
-kxmlgui 6.32.0-1
-l-smash 2.14.5-4
+kservice 6.32.0-1 // Desnescessário para o sistema funcionar
+ktextwidgets 6.32.0-1 // Desnescessário para o sistema funcionar
+kwallet 6.32.0-1 // Desnescessário para o sistema funcionar
+kwidgetsaddons 6.32.0-1 // Desnescessário para o sistema funcionar
+kwindowsystem 6.32.0-1 // Desnescessário para o sistema funcionar
+kxmlgui 6.32.0-1 // Desnescessário para o sistema funcionar
+l-smash 2.14.5-4 // Desnescessário para o sistema funcionar
 lame 4.0-1
-lapack 3.12.1-2
+lapack 3.12.1-2 // Desnescessário para o sistema funcionar
 lcms2 2.20-1
 leancrypto 1.9.1-1
 lib32-alsa-lib 1.2.16.1-1
-lib32-alsa-plugins 1.2.12-1
+lib32-alsa-plugins 1.2.12-1 // Desnescessário para o sistema funcionar
 lib32-brotli 1.2.1-1
 lib32-bzip2 1.0.8-4
 lib32-curl 8.23.0-2
 lib32-dbus 1.16.4-1
 lib32-e2fsprogs 1.47.4-1
 lib32-expat 2.11.0-1
-lib32-fontconfig 2:2.18.4-1
+lib32-fontconfig 2:2.18.4-1 // Desnescessário para o sistema funcionar
 lib32-freetype2 2.15.0-1
-lib32-gamemode 1.8.2-1
+lib32-gamemode 1.8.2-1 // Desnescessário para o sistema funcionar
 lib32-gcc-libs 16.2.1+r23+gd564253eb6c8-1
-lib32-glew 2.3.1-1
+lib32-glew 2.3.1-1 // Desnescessário para o sistema funcionar
 lib32-glib2 2.90.2-1
 lib32-glibc 2.44+r78+gfcfb867c58ab-1
-lib32-glu 9.0.3-2
+lib32-glu 9.0.3-2 // Desnescessário para o sistema funcionar
 lib32-gmp 6.3.0-2
 lib32-gnutls 3.8.14-1
 lib32-icu 78.3-1
 lib32-json-c 0.19-1
 lib32-keyutils 1.6.3-4
 lib32-krb5 1.22.2-2
-lib32-libdrm 2.4.134-1
-lib32-libelf 0.197-1
+lib32-libdrm 2.4.134-1 // Desnescessário para o sistema funcionar
+lib32-libelf 0.197-1 // Desnescessário para o sistema funcionar
 lib32-libffi 3.8.3-1
 lib32-libgcrypt 1.12.4-1
-lib32-libglvnd 1.7.0-1
+lib32-libglvnd 1.7.0-1 // Desnescessário para o sistema funcionar
 lib32-libgpg-error 1.61-1
-lib32-libice 1.1.2-1
+lib32-libice 1.1.2-1 // Desnescessário para o sistema funcionar
 lib32-libidn2 2.3.8-1
 lib32-libldap 2.7.2-2
 lib32-libnghttp2 1.71.0-1
 lib32-libnghttp3 1.19.0-1
 lib32-libngtcp2 1.26.0-2
-lib32-libnm 1.58.1-2
-lib32-libpciaccess 0.19-1
+lib32-libnm 1.58.1-2 // Desnescessário para o sistema funcionar
+lib32-libpciaccess 0.19-1 // Desnescessário para o sistema funcionar
 lib32-libpipewire 1:1.6.12-1
 lib32-libpng 1.6.59-1
 lib32-libpsl 0.21.5-1
-lib32-libsm 1.2.6-1
+lib32-libsm 1.2.6-1 // Desnescessário para o sistema funcionar
 lib32-libssh2 1.11.1-6
 lib32-libtasn1 4.21.0-1
 lib32-libunistring 1.5-1
-lib32-libva 2.24.1-1
-lib32-libx11 1.8.14-1
-lib32-libxau 1.0.12-1
-lib32-libxcb 1.17.0-1
+lib32-libva 2.24.1-1 // Desnescessário para o sistema funcionar
+lib32-libx11 1.8.14-1 // Desnescessário para o sistema funcionar
+lib32-libxau 1.0.12-1 // Desnescessário para o sistema funcionar
+lib32-libxcb 1.17.0-1 // Desnescessário para o sistema funcionar
 lib32-libxcrypt 4.5.2-1
-lib32-libxcrypt-compat 4.5.2-1
-lib32-libxdmcp 1.1.5-1
-lib32-libxext 1.3.7-1
-lib32-libxfixes 6.0.2-1
-lib32-libxi 1.8.3-1
-lib32-libxinerama 1.1.6-1
+lib32-libxcrypt-compat 4.5.2-1 // Desnescessário para o sistema funcionar
+lib32-libxdmcp 1.1.5-1 // Desnescessário para o sistema funcionar
+lib32-libxext 1.3.7-1 // Desnescessário para o sistema funcionar
+lib32-libxfixes 6.0.2-1 // Desnescessário para o sistema funcionar
+lib32-libxi 1.8.3-1 // Desnescessário para o sistema funcionar
+lib32-libxinerama 1.1.6-1 // Desnescessário para o sistema funcionar
 lib32-libxkbcommon 1.13.2-1
 lib32-libxml2 2.15.4-1
-lib32-libxmu 1.3.1-1
-lib32-libxshmfence 1.3.3-1
-lib32-libxss 1.2.5-1
-lib32-libxt 1.3.1-1
-lib32-libxxf86vm 1.1.7-1
-lib32-llvm-libs 1:23.1.5-1
-lib32-lm_sensors 1:3.6.2-2
-lib32-mangohud 0.8.4-1
-lib32-mesa 1:26.3.1-3
+lib32-libxmu 1.3.1-1 // Desnescessário para o sistema funcionar
+lib32-libxshmfence 1.3.3-1 // Desnescessário para o sistema funcionar
+lib32-libxss 1.2.5-1 // Desnescessário para o sistema funcionar
+lib32-libxt 1.3.1-1 // Desnescessário para o sistema funcionar
+lib32-libxxf86vm 1.1.7-1 // Desnescessário para o sistema funcionar
+lib32-llvm-libs 1:23.1.5-1 // Desnescessário para o sistema funcionar
+lib32-lm_sensors 1:3.6.2-2 // Desnescessário para o sistema funcionar
+lib32-mangohud 0.8.4-1 // Desnescessário para o sistema funcionar
+lib32-mesa 1:26.3.1-3 // Desnescessário para o sistema funcionar
 lib32-ncurses 6.6-2
 lib32-nettle 4.0-2
-lib32-nspr 4.41-1
-lib32-nss 3.135-1
-lib32-nvidia-580xx-utils 580.196.11-1
+lib32-nspr 4.41-1 // Desnescessário para o sistema funcionar
+lib32-nss 3.135-1 // Desnescessário para o sistema funcionar
+lib32-nvidia-580xx-utils 580.196.11-1 // Desnescessário para o sistema funcionar
 lib32-openssl 1:4.1.1-1
 lib32-opus 1.6.1-1
 lib32-p11-kit 0.26.6-1
 lib32-pcre2 10.49-1
-lib32-pipewire 1:1.6.12-1
-lib32-spirv-tools 1:1.4.363.0-1
-lib32-sqlite 3.54.0-1
+lib32-pipewire 1:1.6.12-1 // Desnescessário para o sistema funcionar
+lib32-spirv-tools 1:1.4.363.0-1 // Desnescessário para o sistema funcionar
+lib32-sqlite 3.54.0-1 // Desnescessário para o sistema funcionar
 lib32-systemd 262.2-1
 lib32-util-linux 2.42.4-1
-lib32-vulkan-icd-loader 1.4.363.0-1
-lib32-wayland 1.26.0-1
+lib32-vulkan-icd-loader 1.4.363.0-1 // Desnescessário para o sistema funcionar
+lib32-wayland 1.26.0-1 // Desnescessário para o sistema funcionar
 lib32-xz 5.8.5-1
 lib32-zlib 1.4-1
 lib32-zstd 1.6.0-1
-libaccounts-glib 1.27-3
-libaccounts-qt 1.17-2
-libadwaita 1:1.10.0-1
+libaccounts-glib 1.27-3 // Desnescessário para o sistema funcionar
+libaccounts-qt 1.17-2 // Desnescessário para o sistema funcionar
+libadwaita 1:1.10.0-1 // Desnescessário para o sistema funcionar
 libappindicator 12.10.1-2
 libarchive 3.8.11-2
 libasan 16.2.1+r23+gd564253eb6c8-1
-libass 0.17.5-1
+libass 0.17.5-1 // Desnescessário para o sistema funcionar
 libassuan 3.0.0-1
 libasyncns 1:0.8+r3+g68cd5af-3
 libatasmart 0.19-8
 libatomic 16.2.1+r23+gd564253eb6c8-1
-libavc1394 0.5.4-7
-libavif 1.4.2-1
-libayatana-appindicator 0.6.1-1
-libayatana-indicator 0.9.5-1
-libb2 0.98.1-3
+libavc1394 0.5.4-7 // Desnescessário para o sistema funcionar
+libavif 1.4.2-1 // Desnescessário para o sistema funcionar
+libayatana-appindicator 0.6.1-1 // Desnescessário para o sistema funcionar
+libayatana-indicator 0.9.5-1 // Desnescessário para o sistema funcionar
+libb2 0.98.1-3 // Desnescessário para o sistema funcionar
 libblockdev 3.6.0-1
 libblockdev-crypto 3.6.0-1
 libblockdev-fs 3.6.0-1
@@ -360,10 +360,10 @@ libblockdev-smart 3.6.0-1
 libblockdev-swap 3.6.0-1
 libbluray 1.5.1-1
 libbpf 1.8.0-1
-libbs2b 3.1.0-11
-libbsd 0.12.2-2
+libbs2b 3.1.0-11 // Desnescessário para o sistema funcionar
+libbsd 0.12.2-2 // Desnescessário para o sistema funcionar
 libbytesize 2.12-3
-libcanberra 1:0.30+r2+gc0620e4-6
+libcanberra 1:0.30+r2+gc0620e4-6 // Desnescessário para o sistema funcionar
 libcap 2.78-1
 libcap-ng 1.0-1
 libcdio 2.4.0-1
@@ -376,15 +376,15 @@ libdaemon 0.14-6
 libdatrie 0.2.14-1
 libdbusmenu-glib 18.10.20180917-2
 libdbusmenu-gtk3 18.10.20180917-2
-libdc1394 2.2.7-2
-libde265 1.1.3-1
-libdecor 0.2.5-1
+libdc1394 2.2.7-2 // Desnescessário para o sistema funcionar
+libde265 1.1.3-1 // Desnescessário para o sistema funcionar
+libdecor 0.2.5-1 // Desnescessário para o sistema funcionar
 libdeflate 1.26-1
-libdisplay-info 0.3.0-1
-libdovi 3.4.0-1
+libdisplay-info 0.3.0-1 // Desnescessário para o sistema funcionar
+libdovi 3.4.0-1 // Desnescessário para o sistema funcionar
 libdrm 2.4.134-1
-libdvdnav 7.0.0-1
-libdvdread 7.1.1-1
+libdvdnav 7.0.0-1 // Desnescessário para o sistema funcionar
+libdvdread 7.1.1-1 // Desnescessário para o sistema funcionar
 libebur128 1.2.6-2
 libedit 20260512_3.1-1
 libelf 0.197-1
@@ -399,25 +399,25 @@ libfontenc 1.1.10-1
 libfreeaptx 0.2.2-1
 libgcc 16.2.1+r23+gd564253eb6c8-1
 libgcrypt 1.12.4-1
-libgee 0.20.8-1
+libgee 0.20.8-1 // Desnescessário para o sistema funcionar
 libgfortran 16.2.1+r23+gd564253eb6c8-1
-libgit2 1:1.9.7-2
+libgit2 1:1.9.7-2 // Desnescessário para o sistema funcionar
 libglvnd 1.7.0-3
 libgomp 16.2.1+r23+gd564253eb6c8-1
 libgpg-error 1.61-1
-libgphoto2 2.5.34-1
+libgphoto2 2.5.34-1 // Desnescessário para o sistema funcionar
 libgtop 2.41.5-1
 libgudev 238-4
-libheif 1.23.7-1
+libheif 1.23.7-1 // Desnescessário para o sistema funcionar
 libhwasan 16.2.1+r23+gd564253eb6c8-1
 libice 1.1.2-1
-libidn 1.44-1
+libidn 1.44-1 // Desnescessário para o sistema funcionar
 libidn2 2.3.8-1
-libiec61883 1.2.0-9
-libimagequant 4.4.1-2
-libimobiledevice 1.4.0-3
-libimobiledevice-glue 1.3.2-1
-libinih 62-2
+libiec61883 1.2.0-9 // Desnescessário para o sistema funcionar
+libimagequant 4.4.1-2 // Desnescessário para o sistema funcionar
+libimobiledevice 1.4.0-3 // Desnescessário para o sistema funcionar
+libimobiledevice-glue 1.3.2-1 // Desnescessário para o sistema funcionar
+libinih 62-2 // Desnescessário para o sistema funcionar
 libinput 1.32.0-2
 libisl 0.28-1
 libjpeg-turbo 3.2.1-1
@@ -427,17 +427,17 @@ liblc3 1.1.3-2
 libldac 2.0.2.6-1
 libldap 2.7.2-3
 liblsan 16.2.1+r23+gd564253eb6c8-1
-libluv 1.53.0.1-1
+libluv 1.53.0.1-1 // Desnescessário para o sistema funcionar
 libmakepkg-dropins 20-2
-libmd 1.3.0-1
-libmicrohttpd 1.0.11-1
+libmd 1.3.0-1 // Desnescessário para o sistema funcionar
+libmicrohttpd 1.0.11-1 // Desnescessário para o sistema funcionar
 libmm-glib 1.24.2-2
-libmng 2.0.3-4
+libmng 2.0.3-4 // Desnescessário para o sistema funcionar
 libmnl 1.0.5-2
-libmodplug 0.8.9.2-1
+libmodplug 0.8.9.2-1 // Desnescessário para o sistema funcionar
 libmpc 1.4.1-1
 libmpdclient 2.27-1
-libmtp 1.1.23-1
+libmtp 1.1.23-1 // Desnescessário para o sistema funcionar
 libmysofa 1.3.5-1
 libndp 1.9-1
 libnetfilter_conntrack 1.1.1-1
@@ -447,7 +447,7 @@ libnftnl 1.3.2-1
 libnghttp2 1.71.0-1
 libnghttp3 1.19.0-1
 libngtcp2 1.26.0-2
-libnice 0.1.24-1
+libnice 0.1.24-1 // Desnescessário para o sistema funcionar
 libnl 3.12.0-1
 libnm 1.58.1-3
 libnma 1.10.6-3
@@ -457,69 +457,69 @@ libnsl 2.0.1-2
 libnvme 1.16.2-3
 libobjc 16.2.1+r23+gd564253eb6c8-1
 libogg 1.3.6-1
-libopenmpt 0.8.10-1
+libopenmpt 0.8.10-1 // Desnescessário para o sistema funcionar
 libp11-kit 0.26.6-1
-libpaper 2.2.8-1
+libpaper 2.2.8-1 // Desnescessário para o sistema funcionar
 libpcap 1.11.1-1
 libpciaccess 0.19-1
 libpgm 5.3.128-4
 libpipewire 1:1.6.12-1
-libplacebo 7.387.0-1
-libplist 2.7.0-3
+libplacebo 7.387.0-1 // Desnescessário para o sistema funcionar
+libplist 2.7.0-3 // Desnescessário para o sistema funcionar
 libpng 1.6.59-1
-libprocps 3.3.17-5
+libprocps 3.3.17-5 // Desnescessário para o sistema funcionar
 libproxy 0.5.12-1
 libpsl 0.21.5-2
-libptytty 2.0-6
+libptytty 2.0-6 // Desnescessário para o sistema funcionar
 libpulse 17.0+r134+g77d25a1e6-2
 libquadmath 16.2.1+r23+gd564253eb6c8-1
-libraqm 0.11.0-1
-libraw1394 2.1.2-4
-librist 0.2.20-1
+libraqm 0.11.0-1 // Desnescessário para o sistema funcionar
+libraw1394 2.1.2-4 // Desnescessário para o sistema funcionar
+librist 0.2.20-1 // Desnescessário para o sistema funcionar
 librsvg 2:2.63.4-1
 librsync 1:2.3.4-2
-libsamplerate 0.2.2-3
+libsamplerate 0.2.2-3 // Desnescessário para o sistema funcionar
 libsasl 2.1.28-6
 libseccomp 2.6.2-1
 libsecret 0.21.8.2-1
-libsixel 1.10.5-1
+libsixel 1.10.5-1 // Desnescessário para o sistema funcionar
 libsm 1.2.6-1
 libsndfile 1.2.2-4
 libsodium 1.0.22-1
 libsoup3 3.8.1-1
-libsoxr 0.1.3-5
-libssh 0.12.2-2
+libsoxr 0.1.3-5 // Desnescessário para o sistema funcionar
+libssh 0.12.2-2 // Desnescessário para o sistema funcionar
 libssh2 1.11.1-8
 libstdc++ 16.2.1+r23+gd564253eb6c8-1
 libstemmer 3.2.1-1
 libsysprof-capture 51.0-1
 libtasn1 4.21.0-1
-libtatsu 1.0.5-1
+libtatsu 1.0.5-1 // Desnescessário para o sistema funcionar
 libteam 1.32-3
 libthai 0.1.30-1
-libtheora 1.2.0-1
+libtheora 1.2.0-1 // Desnescessário para o sistema funcionar
 libtiff 4.7.2-2
 libtirpc 1.3.8-1
-libtommath 1.3.0-2
+libtommath 1.3.0-2 // Desnescessário para o sistema funcionar
 libtool 2.6.2-5
 libtsan 16.2.1+r23+gd564253eb6c8-1
 libubsan 16.2.1+r23+gd564253eb6c8-1
-libunibreak 7.0-1
+libunibreak 7.0-1 // Desnescessário para o sistema funcionar
 libunistring 1.5-1
 libunwind 1.8.3-1
 liburing 2.15-1
 libusb 1.0.30-1
-libusbmuxd 2.1.1-2
-libutf8proc 2.12.0-1
+libusbmuxd 2.1.1-2 // Desnescessário para o sistema funcionar
+libutf8proc 2.12.0-1 // Desnescessário para o sistema funcionar
 libuv 1.53.0-1
-libva 2.24.1-1
-libva-nvidia-driver 0.0.18-1
-libvdpau 1.5-4
+libva 2.24.1-1 // Desnescessário para o sistema funcionar
+libva-nvidia-driver 0.0.18-1 // Desnescessário para o sistema funcionar
+libvdpau 1.5-4 // Desnescessário para o sistema funcionar
 libverto 0.3.2-6
 libvorbis 1.3.7-4
-libvpl 2.17.0-1
-libvpx 1.17.0-1
-libvterm 0.3.3-2
+libvpl 2.17.0-1 // Desnescessário para o sistema funcionar
+libvpx 1.17.0-1 // Desnescessário para o sistema funcionar
+libvterm 0.3.3-2 // Desnescessário para o sistema funcionar
 libwacom 2.20.1-1
 libwebp 1.6.0-2
 libwireplumber 0.5.19-1
@@ -547,20 +547,20 @@ libxkbfile 1.2.0-1
 libxklavier 5.4-7
 libxml2 2.15.4-1
 libxmu 1.3.1-1
-libxnvctrl-580xx 580.196.07-1
-libxpm 3.5.20-1
-libxpresent 1.0.2-1
+libxnvctrl-580xx 580.196.07-1 // Desnescessário para o sistema funcionar
+libxpm 3.5.20-1 // Desnescessário para o sistema funcionar
+libxpresent 1.0.2-1 // Desnescessário para o sistema funcionar
 libxrandr 1.5.5-1
 libxrender 0.9.13-1
 libxshmfence 1.3.3-1
-libxslt 1.1.45-3
+libxslt 1.1.45-3 // Desnescessário para o sistema funcionar
 libxss 1.2.5-1
 libxt 1.3.1-1
 libxtst 1.2.6-1
-libxv 1.0.13-1
+libxv 1.0.13-1 // Desnescessário para o sistema funcionar
 libxxf86vm 1.1.7-1
-libyuv r2921+644251f25-1
-libzip 1.11.4-2
+libyuv r2921+644251f25-1 // Desnescessário para o sistema funcionar
+libzip 1.11.4-2 // Desnescessário para o sistema funcionar
 licenses 20240728-1
 lightdm 1:1.33.1-1
 lightdm-gtk-greeter 1:2.0.9-2
@@ -582,91 +582,91 @@ linux-firmware-realtek 20261124-1
 linux-firmware-ti 20261124-1
 linux-firmware-whence 20261124-1
 linux-headers 7.3.7.arch1-1
-linux-lts 6.18.67-1
-linux-lts-headers 6.18.67-1
-lksctp-tools 1.0.21-1
-lld 23.1.5-1
-llhttp 9.3.1-1
-llvm 23.1.5-1
+linux-lts 6.18.67-1 // Desnescessário para o sistema funcionar
+linux-lts-headers 6.18.67-1 // Desnescessário para o sistema funcionar
+lksctp-tools 1.0.21-1 // Desnescessário para o sistema funcionar
+lld 23.1.5-1 // Desnescessário para o sistema funcionar
+llhttp 9.3.1-1 // Desnescessário para o sistema funcionar
+llvm 23.1.5-1 // Desnescessário para o sistema funcionar
 llvm-libs 23.1.5-1
-llvm-lit 23.1.5-1
+llvm-lit 23.1.5-1 // Desnescessário para o sistema funcionar
 lm_sensors 1:3.6.2-1
 lmdb 0.9.35-1
-localsend-bin 1.19.0-3
-losslesscut-bin 3.70.2-1
-lsb-release 2.0.r55.a25a4fc-1
-lsof 4.99.7-1
+localsend-bin 1.19.0-3 // Desnescessário para o sistema funcionar
+losslesscut-bin 3.70.2-1 // Desnescessário para o sistema funcionar
+lsb-release 2.0.r55.a25a4fc-1 // Desnescessário para o sistema funcionar
+lsof 4.99.7-1 // Desnescessário para o sistema funcionar
 lua 5.5.1-1
-lua51-lpeg 1.1.0-5
-luajit 2.1.1795877850+b82d612-1
+lua51-lpeg 1.1.0-5 // Desnescessário para o sistema funcionar
+luajit 2.1.1795877850+b82d612-1 // Desnescessário para o sistema funcionar
 lv2 1.18.10-2
-lxappearance 0.6.4-3
+lxappearance 0.6.4-3 // Desnescessário para o sistema funcionar
 lz4 1:1.11.1-1
 lzo 2.10-5
 m4 1.4.21-2
-mailcap 2.1.54-3
+mailcap 2.1.54-3 // Desnescessário para o sistema funcionar
 make 4.4.1-3
-mangohud 0.8.4-1
-mangojuice 0.9.0-1
-mbedtls3 3.6.8-1
-md4c 0.6.0-2
+mangohud 0.8.4-1 // Desnescessário para o sistema funcionar
+mangojuice 0.9.0-1 // Desnescessário para o sistema funcionar
+mbedtls3 3.6.8-1 // Desnescessário para o sistema funcionar
+md4c 0.6.0-2 // Desnescessário para o sistema funcionar
 mdadm 4.6-2
-media-player-info 26-1
+media-player-info 26-1 // Desnescessário para o sistema funcionar
 mesa 1:26.3.1-3
-mesa-utils 9.0.0-7
-meson 1.12.1-2
-ministream 0.99.1-1
-minizip 1:1.4-1
+mesa-utils 9.0.0-7 // Desnescessário para o sistema funcionar
+meson 1.12.1-2 // Desnescessário para o sistema funcionar
+ministream 0.99.1-1 // Desnescessário para o sistema funcionar
+minizip 1:1.4-1 // Desnescessário para o sistema funcionar
 mkinitcpio 42.2-1
 mkinitcpio-busybox 1.36.1-1
-mlt 7.42.0-3
+mlt 7.42.0-3 // Desnescessário para o sistema funcionar
 mobile-broadband-provider-info 20261111-1
 mpdecimal 4.0.1-3
 mpfr 4.2.2-1
 mpg123 1.34.1-1
-mpv 1:0.42.0-3
-msgpack-c 7.0.2-1
+mpv 1:0.42.0-3 // Desnescessário para o sistema funcionar
+msgpack-c 7.0.2-1 // Desnescessário para o sistema funcionar
 mtdev 1.1.7-1
-mujs 1.3.11-1
-nano 9.3-1
+mujs 1.3.11-1 // Desnescessário para o sistema funcionar
+nano 9.3-1 // Desnescessário para o sistema funcionar
 ncurses 6.6-2
-neovim 0.12.7-1
-netpbm 10.86.51-2
+neovim 0.12.7-1 // Desnescessário para o sistema funcionar
+netpbm 10.86.51-2 // Desnescessário para o sistema funcionar
 nettle 4.0-1
 network-manager-applet 1.36.0-2
 networkmanager 1.58.1-3
 nftables 1:1.1.7-3
-ninja 1.13.2-3
+ninja 1.13.2-3 // Desnescessário para o sistema funcionar
 nm-connection-editor 1.36.0-2
-node-gyp 13.1.0-1
-nodejs 26.14.0-1
-nodejs-nopt 10.0.1-1
-npm 12.2.3-1
+node-gyp 13.1.0-1 // Desnescessário para o sistema funcionar
+nodejs 26.14.0-1 // Desnescessário para o sistema funcionar
+nodejs-nopt 10.0.1-1 // Desnescessário para o sistema funcionar
+npm 12.2.3-1 // Desnescessário para o sistema funcionar
 npth 1.8-1
 nspr 4.41-1
 nss 3.135-1
 numactl 2.0.19-1
 nvidia-580xx-open-dkms 580.196.11-1
-nvidia-580xx-settings 580.196.07-1
+nvidia-580xx-settings 580.196.07-1 // Desnescessário para o sistema funcionar
 nvidia-580xx-utils 580.196.11-1
-ocl-icd 2.3.5-1
-onetbb 2023.2.0-1
-oniguruma 6.9.10-3
-openai-codex 0.174.0-1
-openal 1.25.2-2
-opencore-amr 0.1.6-2
-opencv 5.1.0-4
-openexr 3.5.5-1
-openh264 2.7.0-1
-openjpeg2 2.5.4-1
-openjph 0.33.0-1
-openrgb 1.1-1
+ocl-icd 2.3.5-1 // Desnescessário para o sistema funcionar
+onetbb 2023.2.0-1 // Desnescessário para o sistema funcionar
+oniguruma 6.9.10-3 // Desnescessário para o sistema funcionar
+openai-codex 0.174.0-1 // Desnescessário para o sistema funcionar
+openal 1.25.2-2 // Desnescessário para o sistema funcionar
+opencore-amr 0.1.6-2 // Desnescessário para o sistema funcionar
+opencv 5.1.0-4 // Desnescessário para o sistema funcionar
+openexr 3.5.5-1 // Desnescessário para o sistema funcionar
+openh264 2.7.0-1 // Desnescessário para o sistema funcionar
+openjpeg2 2.5.4-1 // Desnescessário para o sistema funcionar
+openjph 0.33.0-1 // Desnescessário para o sistema funcionar
+openrgb 1.1-1 // Desnescessário para o sistema funcionar
 openssh 10.6p2-1
 openssl 4.1.1-1
 openssl-3 3.5.10-1
-opentimelineio 0.18.1-3
+opentimelineio 0.18.1-3 // Desnescessário para o sistema funcionar
 opus 1.6.1-1
-orc 0.4.44-1
+orc 0.4.44-1 // Desnescessário para o sistema funcionar
 p11-kit 0.26.6-1
 pacman 7.1.0.r9.g54d9411-4
 pacman-mirrorlist 20260610-1
@@ -674,16 +674,16 @@ pahole 1:1.32-1
 pam 1.7.3-1
 pambase 20260616-1
 pango 1:1.59.0-1
-papirus-icon-theme 20260801-1
+papirus-icon-theme 20260801-1 // Desnescessário para o sistema funcionar
 parted 3.8-1
-paru 2.2.1-1
-paru-debug 2.2.1-1
+paru 2.2.1-1 // Desnescessário para o sistema funcionar
+paru-debug 2.2.1-1 // Desnescessário para o sistema funcionar
 patch 2.8.1-1
 pciutils 3.15.0-1
 pcre 8.45-5
 pcre2 10.49-1
 pcsclite 2.5.5-1
-peg 0.1.19-1
+peg 0.1.19-1 // Desnescessário para o sistema funcionar
 perl 5.44.0-1
 perl-error 0.17031-1
 perl-mailtools 2.22-3
@@ -693,161 +693,161 @@ pinentry 1.3.3-1
 pipewire 1:1.6.12-1
 pipewire-alsa 1:1.6.12-1
 pipewire-audio 1:1.6.12-1
-pipewire-jack 1:1.6.12-1
+pipewire-jack 1:1.6.12-1 // Desnescessário para o sistema funcionar
 pipewire-pulse 1:1.6.12-1
 pixman 0.46.4-1
 pkgconf 3.0.11-1
 polkit 128-1
 polkit-gnome 0.105-12
 polybar 3.7.2-3
-poppler 26.11.0-1
-poppler-data 0.4.12-2
-poppler-qt6 26.11.0-1
+poppler 26.11.0-1 // Desnescessário para o sistema funcionar
+poppler-data 0.4.12-2 // Desnescessário para o sistema funcionar
+poppler-qt6 26.11.0-1 // Desnescessário para o sistema funcionar
 popt 1.19-2
-portaudio 1:19.7.0-4
-power-profiles-daemon 0.30-1
-prismlauncher 12.0.0-1
+portaudio 1:19.7.0-4 // Desnescessário para o sistema funcionar
+power-profiles-daemon 0.30-1 // Desnescessário para o sistema funcionar
+prismlauncher 12.0.0-1 // Desnescessário para o sistema funcionar
 procps-ng 4.0.7-1
-protobuf 36.1-1
+protobuf 36.1-1 // Desnescessário para o sistema funcionar
 psmisc 23.7-2
-purpose 6.32.0-1
+purpose 6.32.0-1 // Desnescessário para o sistema funcionar
 python 3.14.10-1
-python-aaf2 1.7.1-4
-python-contourpy 1.4.0-1
-python-cycler 0.12.1-4
-python-dateutil 4.0.0-1
-python-fonttools 4.69.1-1
-python-kiwisolver 1.5.1-1
-python-legacy-cgi 2.6.4-2
-python-lxml 6.2.1-1
-python-matplotlib 3.11.2-1
-python-numpy 2.5.5-1
-python-packaging 26.4-1
-python-pillow 13.0.0-1
-python-pygments 2.21.0-1
-python-pyparsing 3.3.3-1
-python-tqdm 4.70.1-1
-qca-qt6 2.3.12-3
-qhull 2020.2-6
-qqc2-desktop-style 6.32.0-1
-qrencode 4.1.1-4
-qt6-5compat 6.12.1-1
-qt6-base 6.12.1-1
-qt6-declarative 6.12.1-1
-qt6-imageformats 6.12.1-1
-qt6-multimedia 6.12.1-1
-qt6-multimedia-ffmpeg 6.12.1-1
-qt6-networkauth 6.12.1-1
-qt6-positioning 6.12.1-1
-qt6-shadertools 6.12.1-1
-qt6-speech 6.12.1-1
-qt6-svg 6.12.1-1
-qt6-translations 6.12.1-1
-qt6-webchannel 6.12.1-1
-qt6-webengine 6.140.0-2
-ranger 1.9.4-5
-rav1e 0.8.1-3
-re2 2:2025.11.05-6
+python-aaf2 1.7.1-4 // Desnescessário para o sistema funcionar
+python-contourpy 1.4.0-1 // Desnescessário para o sistema funcionar
+python-cycler 0.12.1-4 // Desnescessário para o sistema funcionar
+python-dateutil 4.0.0-1 // Desnescessário para o sistema funcionar
+python-fonttools 4.69.1-1 // Desnescessário para o sistema funcionar
+python-kiwisolver 1.5.1-1 // Desnescessário para o sistema funcionar
+python-legacy-cgi 2.6.4-2 // Desnescessário para o sistema funcionar
+python-lxml 6.2.1-1 // Desnescessário para o sistema funcionar
+python-matplotlib 3.11.2-1 // Desnescessário para o sistema funcionar
+python-numpy 2.5.5-1 // Desnescessário para o sistema funcionar
+python-packaging 26.4-1 // Desnescessário para o sistema funcionar
+python-pillow 13.0.0-1 // Desnescessário para o sistema funcionar
+python-pygments 2.21.0-1 // Desnescessário para o sistema funcionar
+python-pyparsing 3.3.3-1 // Desnescessário para o sistema funcionar
+python-tqdm 4.70.1-1 // Desnescessário para o sistema funcionar
+qca-qt6 2.3.12-3 // Desnescessário para o sistema funcionar
+qhull 2020.2-6 // Desnescessário para o sistema funcionar
+qqc2-desktop-style 6.32.0-1 // Desnescessário para o sistema funcionar
+qrencode 4.1.1-4 // Desnescessário para o sistema funcionar
+qt6-5compat 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-base 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-declarative 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-imageformats 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-multimedia 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-multimedia-ffmpeg 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-networkauth 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-positioning 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-shadertools 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-speech 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-svg 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-translations 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-webchannel 6.12.1-1 // Desnescessário para o sistema funcionar
+qt6-webengine 6.140.0-2 // Desnescessário para o sistema funcionar
+ranger 1.9.4-5 // Desnescessário para o sistema funcionar
+rav1e 0.8.1-3 // Desnescessário para o sistema funcionar
+re2 2:2025.11.05-6 // Desnescessário para o sistema funcionar
 readline 8.3.6-1
-ripgrep 16.0.0-1
+ripgrep 16.0.0-1 // Desnescessário para o sistema funcionar
 rofi 2.1.2-1
-rubberband 4.0.0-2
-rust 1:1.100.1-1
-rxvt-unicode 9.32-1
-rxvt-unicode-terminfo 9.32-1
+rubberband 4.0.0-2 // Desnescessário para o sistema funcionar
+rust 1:1.100.1-1 // Desnescessário para o sistema funcionar
+rxvt-unicode 9.32-1 // Desnescessário para o sistema funcionar
+rxvt-unicode-terminfo 9.32-1 // Desnescessário para o sistema funcionar
 sbc 2.2-1
-sdl2-compat 2.32.74-1
-sdl3 3.4.22-1
+sdl2-compat 2.32.74-1 // Desnescessário para o sistema funcionar
+sdl3 3.4.22-1 // Desnescessário para o sistema funcionar
 sed 4.10-2
-semver 7.8.6-1
+semver 7.8.6-1 // Desnescessário para o sistema funcionar
 serd 0.32.10-1
-shaderc 2026.4-1
+shaderc 2026.4-1 // Desnescessário para o sistema funcionar
 shadow 4.20.4.arch1-1
 shared-mime-info 2.5.1-2
-signon-kwallet-extension 26.08.3-1
-signon-plugin-oauth2 0.25-4
-signon-ui 0.17+20231016-4
-signond 8.61-4
-simdjson 2:5.2.0-1
+signon-kwallet-extension 26.08.3-1 // Desnescessário para o sistema funcionar
+signon-plugin-oauth2 0.25-4 // Desnescessário para o sistema funcionar
+signon-ui 0.17+20231016-4 // Desnescessário para o sistema funcionar
+signond 8.61-4 // Desnescessário para o sistema funcionar
+simdjson 2:5.2.0-1 // Desnescessário para o sistema funcionar
 slang 2.3.3-4
-smartmontools 7.5-2
-snappy 1.3.1-1
-sndio 1.11.0-1
+smartmontools 7.5-2 // Desnescessário para o sistema funcionar
+snappy 1.3.1-1 // Desnescessário para o sistema funcionar
+sndio 1.11.0-1 // Desnescessário para o sistema funcionar
 sof-firmware 2026.09.2-1
-solid 6.32.0-1
-sonnet 6.32.0-1
+solid 6.32.0-1 // Desnescessário para o sistema funcionar
+sonnet 6.32.0-1 // Desnescessário para o sistema funcionar
 sord 0.16.22-1
-sound-theme-freedesktop 0.8-6
+sound-theme-freedesktop 0.8-6 // Desnescessário para o sistema funcionar
 source-highlight 3.1.9-19
 spandsp 3.1.2-1
-spdlog 1.17.0-2
-speex 1.2.1-3
-speexdsp 1.2.1-3
+spdlog 1.17.0-2 // Desnescessário para o sistema funcionar
+speex 1.2.1-3 // Desnescessário para o sistema funcionar
+speexdsp 1.2.1-3 // Desnescessário para o sistema funcionar
 spirv-tools 1:1.4.363.0-1
 sqlite 3.54.1-1
 sratom 0.6.22-1
-srt 1.5.7-3
+srt 1.5.7-3 // Desnescessário para o sistema funcionar
 startup-notification 0.12-9
-steam 1.0.0.87-3
-steam-devices 1.0.0.87-3
+steam 1.0.0.87-3 // Desnescessário para o sistema funcionar
+steam-devices 1.0.0.87-3 // Desnescessário para o sistema funcionar
 stow 2.4.1-1
-stress-ng 0.22.02-1
+stress-ng 0.22.02-1 // Desnescessário para o sistema funcionar
 sudo 1.9.17.p2-7
-svt-av1 4.3.0-1
+svt-av1 4.3.0-1 // Desnescessário para o sistema funcionar
 sxhkd 0.6.3-1
-syndication 6.32.0-1
+syndication 6.32.0-1 // Desnescessário para o sistema funcionar
 systemd 262.2-1
 systemd-libs 262.2-1
 systemd-sysvcompat 262.2-1
-taglib 2.3.2-1
+taglib 2.3.2-1 // Desnescessário para o sistema funcionar
 tar 1.35-5
-tdb 1.4.15-2
+tdb 1.4.15-2 // Desnescessário para o sistema funcionar
 texinfo 7.3-3
 thunar 4.20.10-1
 tinysparql 3.12.0-1
-tomlplusplus 3.5.1-1
+tomlplusplus 3.5.1-1 // Desnescessário para o sistema funcionar
 tpm2-tss 4.2.2s-2
-tree 2.3.2-1
-tree-sitter 0.26.9-1
-tree-sitter-c 0.24.1-2
-tree-sitter-lua 0.5.0-3
-tree-sitter-markdown 0.5.3-2
-tree-sitter-query 0.8.0-2
-tree-sitter-vim 0.8.1-3
-tree-sitter-vimdoc 4.1.0-2
-tslib 1.24-1
+tree 2.3.2-1 // Desnescessário para o sistema funcionar
+tree-sitter 0.26.9-1 // Desnescessário para o sistema funcionar
+tree-sitter-c 0.24.1-2 // Desnescessário para o sistema funcionar
+tree-sitter-lua 0.5.0-3 // Desnescessário para o sistema funcionar
+tree-sitter-markdown 0.5.3-2 // Desnescessário para o sistema funcionar
+tree-sitter-query 0.8.0-2 // Desnescessário para o sistema funcionar
+tree-sitter-vim 0.8.1-3 // Desnescessário para o sistema funcionar
+tree-sitter-vimdoc 4.1.0-2 // Desnescessário para o sistema funcionar
+tslib 1.24-1 // Desnescessário para o sistema funcionar
 ttf-jetbrains-mono-nerd 3.5.1-2
 tzdata 2026f-1
-uchardet 0.0.8-4
+uchardet 0.0.8-4 // Desnescessário para o sistema funcionar
 udisks2 2.12.0-1
-ufw 0.36.2-7
-unibilium 2.1.4-1
-unzip 6.0-23
-upower 1.91.5-1
-usbmuxd 1.1.1-4
-usbutils 020-1
+ufw 0.36.2-7 // Desnescessário para o sistema funcionar
+unibilium 2.1.4-1 // Desnescessário para o sistema funcionar
+unzip 6.0-23 // Desnescessário para o sistema funcionar
+upower 1.91.5-1 // Desnescessário para o sistema funcionar
+usbmuxd 1.1.1-4 // Desnescessário para o sistema funcionar
+usbutils 020-1 // Desnescessário para o sistema funcionar
 util-linux 2.42.4-1
 util-linux-libs 2.42.4-1
-v4l-utils 1.32.0-2
-vala 0.56.19-2
-vapoursynth 81-1
-verdict 1.4.5-3
-vid.stab 1.1.2-1
-vim 9.2.1453-1
-vim-runtime 9.2.1453-1
-vmaf 3.2.1-1
+v4l-utils 1.32.0-2 // Desnescessário para o sistema funcionar
+vala 0.56.19-2 // Desnescessário para o sistema funcionar
+vapoursynth 81-1 // Desnescessário para o sistema funcionar
+verdict 1.4.5-3 // Desnescessário para o sistema funcionar
+vid.stab 1.1.2-1 // Desnescessário para o sistema funcionar
+vim 9.2.1453-1 // Desnescessário para o sistema funcionar
+vim-runtime 9.2.1453-1 // Desnescessário para o sistema funcionar
+vmaf 3.2.1-1 // Desnescessário para o sistema funcionar
 volume_key 0.3.12-12
-vulkan-headers 1:1.4.363.0-1
-vulkan-icd-loader 1.4.363.0-1
-vulkan-tools 1.4.363.0-1
+vulkan-headers 1:1.4.363.0-1 // Desnescessário para o sistema funcionar
+vulkan-icd-loader 1.4.363.0-1 // Desnescessário para o sistema funcionar
+vulkan-tools 1.4.363.0-1 // Desnescessário para o sistema funcionar
 wayland 1.26.0-1
 webrtc-audio-processing-1 1.3-6
-wget 1.25.0-6
+wget 1.25.0-6 // Desnescessário para o sistema funcionar
 which 2.25-1
 wireplumber 0.5.19-1
 wpa_supplicant 2:2.12-2
-x264 3:0.165.r3222.b35605a-2
-x265 4.3-1
+x264 3:0.165.r3222.b35605a-2 // Desnescessário para o sistema funcionar
+x265 4.3-1 // Desnescessário para o sistema funcionar
 xcb-imdkit 1.0.11-1
 xcb-proto 1.17.0-4
 xcb-util 0.4.1-2
@@ -857,10 +857,10 @@ xcb-util-keysyms 0.4.1-5
 xcb-util-renderutil 0.3.10-2
 xcb-util-wm 0.4.2-2
 xcb-util-xrm 1.3-4
-xclip 0.13-6
-xdg-desktop-portal 1.22.1-2
-xdg-desktop-portal-gtk 1.15.3-2
-xdg-user-dirs 0.20-1
+xclip 0.13-6 // Desnescessário para o sistema funcionar
+xdg-desktop-portal 1.22.1-2 // Desnescessário para o sistema funcionar
+xdg-desktop-portal-gtk 1.15.3-2 // Desnescessário para o sistema funcionar
+xdg-user-dirs 0.20-1 // Desnescessário para o sistema funcionar
 xdg-utils 1.2.1-2
 xdo 0.5.7-3
 xf86-input-libinput 1.5.0-1
@@ -870,8 +870,8 @@ xorg-fonts-encodings 1.1.0-2
 xorg-server 21.1.26-1
 xorg-server-common 21.1.26-1
 xorg-setxkbmap 1.3.5-1
-xorg-xauth 1.1.5-1
-xorg-xinit 1.4.4-1
+xorg-xauth 1.1.5-1 // Desnescessário para o sistema funcionar
+xorg-xinit 1.4.4-1 // Desnescessário para o sistema funcionar
 xorg-xkbcomp 1.5.0-1
 xorg-xmodmap 1.0.12-1
 xorg-xprop 1.2.8-1
@@ -879,17 +879,17 @@ xorg-xrandr 1.5.4-1
 xorg-xrdb 1.2.3-1
 xorg-xset 1.2.6-1
 xorgproto 2026.1-1
-xvidcore 1.3.7-4
+xvidcore 1.3.7-4 // Desnescessário para o sistema funcionar
 xxhash 0.8.4-1
 xz 5.8.5-1
-yarn 1.22.22-2
-yyjson 0.13.0-1
-zenity 4.2.2-1
+yarn 1.22.22-2 // Desnescessário para o sistema funcionar
+yyjson 0.13.0-1 // Desnescessário para o sistema funcionar
+zenity 4.2.2-1 // Desnescessário para o sistema funcionar
 zeromq 4.3.5-3
-zimg 3.0.6-2
-zip 3.0-14
+zimg 3.0.6-2 // Desnescessário para o sistema funcionar
+zip 3.0-14 // Desnescessário para o sistema funcionar
 zix 0.8.2-1
 zlib 1:1.4-1
 zlib-ng 2.3.3-1
-zram-generator 1.2.1-1
+zram-generator 1.2.1-1 // Desnescessário para o sistema funcionar
 zstd 1.6.0-1

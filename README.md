@@ -4,6 +4,12 @@ Configurações pessoais do meu ambiente Arch Linux com BSPWM, gerenciadas pelo 
 
 O projeto foi desenvolvido originalmente para o Dell G15 5530, com suporte à restauração em outros computadores através de perfis de hardware e detecção automática de dispositivos.
 
+## Capturas de tela
+
+![Área de trabalho com BSPWM e Polybar](assets/prints-of-the-system/desktop.png)
+
+![Terminal Kitty com o monitor de sistema btop](assets/prints-of-the-system/terminal-btop.png)
+
 ## Ambiente
 
 | Componente | Aplicativo |
@@ -50,13 +56,6 @@ Instale as dependências iniciais:
 
 ```bash
 sudo pacman -Syu --needed git base-devel stow github-cli
-```
-
-Como o repositório é privado, autentique-se no GitHub:
-
-```bash
-gh auth login
-gh auth setup-git
 ```
 
 Clone o repositório:
@@ -124,6 +123,11 @@ Esse arquivo não é versionado.
 
 ```text
 .dotfiles/
+├── .gitignore
+├── assets/
+│   └── prints-of-the-system/
+│       ├── desktop.png
+│       └── terminal-btop.png
 ├── autostart/
 ├── bspwm/
 ├── btop/
@@ -139,7 +143,13 @@ Esse arquivo não é versionado.
 ├── openrgb/
 ├── packages/
 │   ├── custom/
+│   │   └── nvidia-580xx-open-dkms/
+│   │       └── PKGBUILD
 │   ├── hardware/
+│   │   ├── dell-g15.txt
+│   │   ├── intel.txt
+│   │   ├── nvidia-aur.txt
+│   │   └── nvidia.txt
 │   ├── aur-helper.txt
 │   ├── aur.txt
 │   ├── pacman.txt
@@ -151,13 +161,20 @@ Esse arquivo não é versionado.
 ├── sxhkd/
 ├── system/
 │   ├── boot/
+│   │   └── loader/
+│   │       ├── entries/
+│   │       └── loader.conf
 │   ├── etc/
 │   ├── hardware/
 │   └── services/
+│       ├── system.txt
+│       └── user.txt
 ├── themes/
 ├── thunar/
 ├── vkbasalt/
 ├── wallpapers/
+│   └── Pictures/
+│       └── Wallpapers/
 ├── xresources/
 ├── install-slidefx.sh
 ├── install.sh
@@ -216,6 +233,8 @@ As listas de pacotes estão separadas por finalidade:
 - `versions.txt`: registro histórico das versões instaladas.
 
 O registro de versões não representa um mecanismo de instalação de versões antigas.
+
+O comentário `// Desnescessário para o sistema funcionar` identifica pacotes opcionais para a inicialização do Arch Linux, a restauração e o funcionamento básico do BSPWM e o suporte ao hardware do Dell G15. A classificação inclui as dependências obrigatórias registradas no Pacman local. O instalador ignora o texto dos comentários e continua instalando os pacotes das opções selecionadas.
 
 ## NVIDIA
 

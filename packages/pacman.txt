@@ -1,83 +1,83 @@
-7zip
+7zip // Desnescessário para o sistema funcionar
 base-devel
-bluez
-bluez-utils
-breeze-cursors
-brightnessctl
+bluez // Desnescessário para o sistema funcionar
+bluez-utils // Desnescessário para o sistema funcionar
+breeze-cursors // Desnescessário para o sistema funcionar
+brightnessctl // Desnescessário para o sistema funcionar
 bspwm
-btop
-ddcutil
-dmenu
-dmidecode
+btop // Desnescessário para o sistema funcionar
+ddcutil // Desnescessário para o sistema funcionar
+dmenu // Desnescessário para o sistema funcionar
+dmidecode // Desnescessário para o sistema funcionar
 dunst
-fastfetch
+fastfetch // Desnescessário para o sistema funcionar
 feh
-firefox
+firefox // Desnescessário para o sistema funcionar
 fish
-flameshot
-gamemode
+flameshot // Desnescessário para o sistema funcionar
+gamemode // Desnescessário para o sistema funcionar
 git
-github-cli
-gst-plugin-pipewire
+github-cli // Desnescessário para o sistema funcionar
+gst-plugin-pipewire // Desnescessário para o sistema funcionar
 gvfs
-gvfs-afc
-gvfs-gphoto2
-gvfs-mtp
-htop
-kdenlive
+gvfs-afc // Desnescessário para o sistema funcionar
+gvfs-gphoto2 // Desnescessário para o sistema funcionar
+gvfs-mtp // Desnescessário para o sistema funcionar
+htop // Desnescessário para o sistema funcionar
+kdenlive // Desnescessário para o sistema funcionar
 kitty
-lib32-gamemode
-lib32-mangohud
-libmtp
+lib32-gamemode // Desnescessário para o sistema funcionar
+lib32-mangohud // Desnescessário para o sistema funcionar
+libmtp // Desnescessário para o sistema funcionar
 libpulse
 lightdm
 lightdm-gtk-greeter
-lxappearance
-mangohud
-mesa-utils
-mpv
-nano
-neovim
+lxappearance // Desnescessário para o sistema funcionar
+mangohud // Desnescessário para o sistema funcionar
+mesa-utils // Desnescessário para o sistema funcionar
+mpv // Desnescessário para o sistema funcionar
+nano // Desnescessário para o sistema funcionar
+neovim // Desnescessário para o sistema funcionar
 network-manager-applet
 networkmanager
-openai-codex
-openrgb
-papirus-icon-theme
+openai-codex // Desnescessário para o sistema funcionar
+openrgb // Desnescessário para o sistema funcionar
+papirus-icon-theme // Desnescessário para o sistema funcionar
 picom
 pipewire
 pipewire-alsa
-pipewire-jack
+pipewire-jack // Desnescessário para o sistema funcionar
 pipewire-pulse
 polkit-gnome
 polybar
-power-profiles-daemon
-prismlauncher
-ranger
+power-profiles-daemon // Desnescessário para o sistema funcionar
+prismlauncher // Desnescessário para o sistema funcionar
+ranger // Desnescessário para o sistema funcionar
 rofi
-rxvt-unicode
-smartmontools
-steam
+rxvt-unicode // Desnescessário para o sistema funcionar
+smartmontools // Desnescessário para o sistema funcionar
+steam // Desnescessário para o sistema funcionar
 stow
-stress-ng
+stress-ng // Desnescessário para o sistema funcionar
 sudo
 sxhkd
 thunar
-tree
+tree // Desnescessário para o sistema funcionar
 ttf-jetbrains-mono-nerd
-ufw
-unzip
-usbmuxd
-vim
-vulkan-tools
-wget
+ufw // Desnescessário para o sistema funcionar
+unzip // Desnescessário para o sistema funcionar
+usbmuxd // Desnescessário para o sistema funcionar
+vim // Desnescessário para o sistema funcionar
+vulkan-tools // Desnescessário para o sistema funcionar
+wget // Desnescessário para o sistema funcionar
 wireplumber
 wpa_supplicant
-xclip
+xclip // Desnescessário para o sistema funcionar
 xdg-utils
 xdo
 xorg-server
-xorg-xinit
+xorg-xinit // Desnescessário para o sistema funcionar
 xorg-xrandr
 xorg-xset
-zip
-zram-generator
+zip // Desnescessário para o sistema funcionar
+zram-generator // Desnescessário para o sistema funcionar

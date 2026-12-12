@@ -66,6 +66,23 @@ confirm() {
     [[ "$answer" =~ ^[sS]$ ]]
 }
 
+# Read package names, ignoring inline comments and blank lines.
+read_package_list() {
+    local -n result=$1
+    shift
+    local file line package
+
+    result=()
+    for file in "$@"; do
+        while IFS= read -r line || [[ -n "$line" ]]; do
+            read -r package <<< "${line%%//*}"
+            if [[ -n "$package" ]]; then
+                result+=("$package")
+            fi
+        done < "$file" || return 1
+    done
+}
+
 # Environment validation
 check_environment() {
     if [[ "$EUID" -eq 0 ]]; then
@@ -130,7 +147,7 @@ install_pacman() {
         return 1
     fi
 
-    mapfile -t packages <"$PACKAGES/pacman.txt" || return 1
+    read_package_list packages "$PACKAGES/pacman.txt" || return 1
 
     sudo pacman -Syu --needed "${packages[@]}" || return 1
 
@@ -191,7 +208,7 @@ install_aur() {
 
     install_paru || return 1
 
-    mapfile -t packages <"$PACKAGES/aur.txt" || return 1
+    read_package_list packages "$PACKAGES/aur.txt" || return 1
 
     paru -S --needed "${packages[@]}" || return 1
 
@@ -244,10 +261,8 @@ install_hardware() {
         if confirm "Instalar os pacotes específicos do Dell G15?"; then
             local -a packages
 
-            mapfile -t packages < <(
-                cat "$PACKAGES/hardware/intel.txt" \
-                    "$PACKAGES/hardware/dell-g15.txt"
-            )
+            read_package_list packages "$PACKAGES/hardware/intel.txt" \
+                "$PACKAGES/hardware/dell-g15.txt" || return 1
 
             sudo pacman -Syu --needed "${packages[@]}" || return 1
 
@@ -552,7 +567,7 @@ install_system() {
 
     local -a packages
 
-    mapfile -t packages <"$PACKAGES/system.txt" || return 1
+    read_package_list packages "$PACKAGES/system.txt" || return 1
 
     printf '%s\n' "${packages[@]}"
 
