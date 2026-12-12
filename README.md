@@ -101,7 +101,7 @@ Depois de editar a barra, rode `polybar-msg cmd restart`. Se o espaço abaixo de
 | `Super + Shift + número` | Envia a janela ao desktop escolhido, acompanha a troca animada e mantém o foco nela |
 | `Super + Esc` | Recarrega os atalhos do SXHKD |
 
-Os atalhos usam um script comum para sinalizar ao Picom a direção antes de trocar de desktop. Com o Picom ativo, as janelas do destino entram pela esquerda ao avançar (por exemplo, de 1 para 2) e pela direita ao voltar (de 2 para 1). Sem o Picom, os atalhos continuam trocando de desktop e acompanhando a janela movida.
+Os atalhos e os desktops clicáveis da Polybar usam um script comum para sinalizar ao Picom a direção antes da troca. Ao ir para qualquer desktop de índice maior, as janelas do destino entram pela direita. Ao ir para um de índice menor, entram pela esquerda. Isso também vale para saltos entre desktops não adjacentes, mesmo ao mover uma janela junto. Sem o Picom, a troca mantém o foco e ocorre sem animação.
 
 ## GNU Stow e backup
 

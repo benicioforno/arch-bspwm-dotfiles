@@ -34,11 +34,11 @@ case "$destination" in
             fi
         done
         ;;
-    1|2|3|4|5|6|7|8|9|10) target_index=$((destination - 1)) ;;
-    *) exit 1 ;;
+    ''|*[!0-9]*) exit 1 ;;
+    *) target_index=$((10#$destination - 1)) ;;
 esac
 
-[[ -v target_index ]] && (( target_index < count )) || exit 1
+[[ -v target_index ]] && (( target_index >= 0 && target_index < count )) || exit 1
 target=${desktops[target_index]}
 [[ "$target" != "$current" ]] || exit 0
 
