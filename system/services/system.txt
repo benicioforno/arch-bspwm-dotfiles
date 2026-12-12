@@ -5,6 +5,7 @@ NetworkManager-dispatcher.service  enabled disabled
 NetworkManager-wait-online.service enabled disabled
 NetworkManager.service             enabled disabled
 nvidia-hibernate.service           enabled disabled
+nvidia-powerd.service              enabled disabled
 nvidia-resume.service              enabled disabled
 nvidia-suspend.service             enabled disabled
 power-profiles-daemon.service      enabled disabled
