@@ -62,9 +62,6 @@ pgrep -x dunst >/dev/null || dunst &
 # Flameshot
 pgrep -x flameshot >/dev/null || flameshot &
 
-# OpenRGB
-pgrep -x openrgb >/dev/null || openrgb --gui --startminimized --profile Mocha.orp &
-
 # Monochrome borders
 bspc config normal_border_color "#303030"
 bspc config active_border_color "#666666"

@@ -20,7 +20,6 @@ Configurações do meu ambiente BSPWM, versionadas com Git e vinculadas ao diret
 | `gtk/`, `fontconfig/`, `xresources/`, `thunar/`, `mimeapps/` | Preferências do usuário, tipografia e associações |
 | `themes/`, `icons/`, `wallpapers/`, `assets/` | Temas, ícones, wallpapers e capturas do README |
 | `fastfetch/`, `btop/`, `mangohud/`, `vkbasalt/` | Monitoramento e preferências de overlays |
-| `openrgb/` e `autostart/` | Módulos opcionais para OpenRGB |
 | `system/` | Referências específicas da máquina, incluindo a receita NVIDIA arquivada |
 
 ## Instalação
@@ -62,7 +61,7 @@ O instalador declara as listas em `OFFICIAL_PACKAGES` e `AUR_PACKAGES` no `insta
 | LazyVim, busca e clipboard X11 | `neovim`, `ripgrep`, `fd`, `lazygit`, `tree-sitter-cli`, `curl`, `unzip`, `xclip` |
 | Aparência e fontes de fallback | `papirus-icon-theme`, `breeze-cursors`, `ttf-jetbrains-mono-nerd`, `noto-fonts`, `noto-fonts-emoji` |
 
-**AUR** — `otf-departure-mono-nerd` fornece a fonte principal. OpenRGB, MangoHud, vkBasalt e o CLI usado pelo plugin opcional do Codex no Neovim podem ser instalados conforme o uso. Para DDC/CI, o monitor deve oferecer suporte a esse protocolo e o usuário precisa ter acesso ao dispositivo correspondente.
+**AUR** — `otf-departure-mono-nerd` fornece a fonte principal. MangoHud, vkBasalt e o CLI usado pelo plugin opcional do Codex no Neovim podem ser instalados conforme o uso. Para DDC/CI, o monitor deve oferecer suporte a esse protocolo e o usuário precisa ter acesso ao dispositivo correspondente.
 
 ## Departure Mono
 

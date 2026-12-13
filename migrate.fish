@@ -55,13 +55,9 @@ migrate mangohud .config/MangoHud
 migrate gtk .config/gtk-3.0
 migrate thunar .config/Thunar
 migrate flameshot .config/flameshot
-migrate openrgb .config/OpenRGB
 migrate fastfetch .config/fastfetch
 migrate btop .config/btop
-migrate ranger .config/ranger
-migrate mpv .config/mpv
 migrate vkbasalt .config/vkBasalt
-migrate autostart .config/autostart
 migrate xresources .Xresources
 migrate mimeapps .config/mimeapps.list
 
