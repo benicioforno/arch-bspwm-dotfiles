@@ -13,12 +13,12 @@
 
 [urgency_low]
     background = "#141414"
-    foreground = "#e3e3e3"
+    foreground = "#ffffff"
     timeout = 3
 
 [urgency_normal]
     background = "#141414"
-    foreground = "#e3e3e3"
+    foreground = "#ffffff"
     timeout = 5
 
 [urgency_critical]

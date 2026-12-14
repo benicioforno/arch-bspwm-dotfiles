@@ -1,7 +1,7 @@
 * {
   base:                        #141414;
   surface:                     #242424;
-  text:                        #e3e3e3;
+  text:                        #ffffff;
   outline:                     #777777;
   active:                      #b9b9b9;
   urgent:                      #ffffff;

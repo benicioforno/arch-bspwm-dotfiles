@@ -2,7 +2,7 @@ local theme = {
   normal = {
     a = { fg = "#ffffff", bg = "#363636", gui = "bold" },
     b = { fg = "#eeeeee", bg = "#222222" },
-    c = { fg = "#dedede", bg = "#151515" },
+    c = { fg = "#ffffff", bg = "#151515" },
   },
   inactive = {
     a = { fg = "#bcbcbc", bg = "#222222" },

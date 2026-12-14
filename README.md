@@ -80,7 +80,7 @@ Para aplicar alterações em uma sessão X11 existente, mescle o Xresources com 
 
 ## Tema monocromático
 
-BSPWM, Polybar, Rofi, Dunst e Kitty usam fundos escuros, texto claro e destaques em tons de cinza. O GTK usa Adwaita escuro com realces neutros, o LazyVim usa o tema `quiet` com o Explorer e a Lualine ajustados, e o btop usa `greyscale`. Os ícones Papirus, o cursor Breeze Light e a fonte Departure Mono continuam em uso.
+BSPWM, Polybar, Rofi, Dunst e Kitty usam fundos escuros, texto principal branco e indicadores secundários em cinza. O GTK usa Adwaita escuro com realces neutros, o LazyVim usa o tema `quiet` com o Explorer e a Lualine ajustados, e o btop usa uma variação de `greyscale` com texto branco. Os ícones Papirus, o cursor Breeze Light e a fonte Departure Mono continuam em uso.
 
 ## Polybar e espaçamento
 

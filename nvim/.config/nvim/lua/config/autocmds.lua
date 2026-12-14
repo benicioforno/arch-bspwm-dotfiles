@@ -7,19 +7,20 @@
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
 
-local function style_snacks_picker()
+local function style_quiet()
   if vim.g.colors_name ~= "quiet" then
     return
   end
 
   local highlights = {
-    SnacksPicker = { fg = "#dedede", bg = "#151515" },
+    Normal = { fg = "#ffffff", bg = "#000000" },
+    SnacksPicker = { fg = "#ffffff", bg = "#151515" },
     SnacksPickerInput = { fg = "#eeeeee", bg = "#222222" },
     SnacksPickerListCursorLine = { fg = "#ffffff", bg = "#363636", bold = true },
     SnacksPickerBorder = { fg = "#777777", bg = "#151515" },
     SnacksPickerTitle = { fg = "#eeeeee", bg = "#151515", bold = true },
     SnacksPickerTree = { fg = "#858585" },
-    SnacksPickerDirectory = { fg = "#dedede" },
+    SnacksPickerDirectory = { fg = "#ffffff" },
     SnacksPickerGitStatusModified = { fg = "#eeeeee", bold = true },
     SnacksPickerGitStatusUntracked = { fg = "#acacac", italic = true },
   }
@@ -30,8 +31,8 @@ local function style_snacks_picker()
 end
 
 vim.api.nvim_create_autocmd("ColorScheme", {
-  group = vim.api.nvim_create_augroup("QuietSnacksPicker", { clear = true }),
+  group = vim.api.nvim_create_augroup("QuietContrast", { clear = true }),
   pattern = "quiet",
-  callback = style_snacks_picker,
+  callback = style_quiet,
 })
-style_snacks_picker()
+style_quiet()
