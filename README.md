@@ -82,6 +82,10 @@ Para aplicar alterações em uma sessão X11 existente, mescle o Xresources com 
 
 BSPWM, Polybar, Rofi, Dunst e Kitty usam fundos escuros, texto principal branco e indicadores secundários em cinza. O GTK usa Adwaita escuro com realces neutros, o LazyVim usa o tema `quiet` com o Explorer e a Lualine ajustados, e o btop usa uma variação de `greyscale` com texto branco. Os ícones Papirus, o cursor Breeze Light e a fonte Departure Mono continuam em uso.
 
+## Fastfetch
+
+O Fastfetch usa o logo branco de `fastfetch/.config/fastfetch/arch-logo.txt`. A configuração encurta os nomes da CPU e da GPU NVIDIA deste notebook, oculta a GPU integrada e exibe a carga e o estado da alimentação da bateria.
+
 ## Polybar e espaçamento
 
 A barra tem 25 px de altura e usa Departure Mono a 10 pt, com deslocamento vertical de 2 px. Em `polybar/.config/polybar/config.ini`, `module-margin = 3px` controla a margem de cada lado dos módulos, inclusive entre o ícone do Arch e os desktops. Os quatro valores `label-*-padding = 1` controlam o espaço em torno dos números dos desktops. O BSPWM usa 4 px de espaço entre janelas e carrega o wallpaper `dark-pixel-earth.png`.

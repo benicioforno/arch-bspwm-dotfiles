@@ -1,33 +1,44 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/arch-logo.txt",
+    "color": { "1": "#ffffff" }
+  },
   "modules": [
+    "break",
+    "break",
     "break",
 
     "os",
+    "wm",
     "host",
+
+    "break",
+
     "kernel",
     "uptime",
     "packages",
 
     "break",
 
-    "de",
-    "wm",
-    "wmtheme",
-    "theme",
-
-    "break",
-
-    "cpu",
-    "gpu",
+    {
+      "type": "cpu",
+      "format": "13th Gen i5-13450HX ({core-types}) @{freq-max}"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU",
+      "hideType": "integrated",
+      "format": "NVIDIA GeForce RTX 3050 6GB"
+    },
     "memory",
     "disk",
-
-    "break",
-
-    "battery",
+    {
+      "type": "battery",
+      "key": "Battery"
+    },
     "poweradapter",
-    "localip",
 
     "break",
   ]
